@@ -1,0 +1,5942 @@
+[
+{
+"source": "TAT-DQA",
+"query_id": 10624,
+"query": "What was the difference in committed backlog between December 31 and September 30, 2019?",
+"doc": "aci-worldwide-inc_2019",
+"positive_page": 37,
+"hard_negative_page": 78,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 10682,
+"query": "What was the percentage of vested RSUs that the company withheld to pay the employees\u2019 portion of the minimum payroll withholding taxes in 2019?",
+"doc": "aci-worldwide-inc_2019",
+"positive_page": 85,
+"hard_negative_page": 84,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 10718,
+"query": "What was the number of nonvested shares at expected attainment in 2018?",
+"doc": "aci-worldwide-inc_2019",
+"positive_page": 84,
+"hard_negative_page": 85,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 10639,
+"query": "What was the net income in 2017?",
+"doc": "aci-worldwide-inc_2019",
+"positive_page": 60,
+"hard_negative_page": 38,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 10569,
+"query": "What was the billed receivables in 2019?",
+"doc": "aci-worldwide-inc_2019",
+"positive_page": 70,
+"hard_negative_page": 32,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 10608,
+"query": "What percentage of the total contractual obligations consists of term loans?",
+"doc": "aci-worldwide-inc_2019",
+"positive_page": 46,
+"hard_negative_page": 77,
+"ambiguous_text": true
+},
+{
+"source": "TAT-DQA",
+"query_id": 10676,
+"query": "What is the difference in the Weighted Average Exercise Price between Exercised and Forfeited stock options?",
+"doc": "aci-worldwide-inc_2019",
+"positive_page": 83,
+"hard_negative_page": 49,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 10655,
+"query": "How much did it cost the company to acquire certain technology assets of RevChip, LLC (\"RevChip\") and TranSend Integrated Technologies Inc. (\"TranSend\")?",
+"doc": "aci-worldwide-inc_2019",
+"positive_page": 74,
+"hard_negative_page": 44,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 10607,
+"query": "What percentage of the total contractual obligations consists of term loans?",
+"doc": "aci-worldwide-inc_2019",
+"positive_page": 45,
+"hard_negative_page": 77,
+"ambiguous_text": true
+},
+{
+"source": "TAT-DQA",
+"query_id": 10623,
+"query": "What was the committed backlog in June 30, 2019?",
+"doc": "aci-worldwide-inc_2019",
+"positive_page": 37,
+"hard_negative_page": 91,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 10654,
+"query": "What does Walletron deliver?",
+"doc": "aci-worldwide-inc_2019",
+"positive_page": 74,
+"hard_negative_page": 66,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 10594,
+"query": "What was the change in term loans between 2018 and 2019?",
+"doc": "aci-worldwide-inc_2019",
+"positive_page": 77,
+"hard_negative_page": 46,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 10591,
+"query": "What were the term loans in 2019?",
+"doc": "aci-worldwide-inc_2019",
+"positive_page": 77,
+"hard_negative_page": 46,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 10665,
+"query": "What was the percentage change in increases for tax positions established for the current year between 2018 and 2019?",
+"doc": "aci-worldwide-inc_2019",
+"positive_page": 89,
+"hard_negative_page": 43,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 10592,
+"query": "What were the term loans in 2018?",
+"doc": "aci-worldwide-inc_2019",
+"positive_page": 77,
+"hard_negative_page": 46,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8372,
+"query": "What was the expiration date of the 10 million secured promissory notes issued in December 2013?",
+"doc": "acura-pharmaceuticals-inc_2019",
+"positive_page": 113,
+"hard_negative_page": 58,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8401,
+"query": "What is the increase in Net deferred tax assets from 2018 to 2019?",
+"doc": "acura-pharmaceuticals-inc_2019",
+"positive_page": 117,
+"hard_negative_page": 60,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8388,
+"query": "What was the depreciation expense in 2018?",
+"doc": "acura-pharmaceuticals-inc_2019",
+"positive_page": 108,
+"hard_negative_page": 100,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8366,
+"query": "What is the closing price in March, 2020",
+"doc": "acura-pharmaceuticals-inc_2019",
+"positive_page": 53,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8352,
+"query": "What are the investing activities in 2018 and 2019?",
+"doc": "acura-pharmaceuticals-inc_2019",
+"positive_page": 57,
+"hard_negative_page": 58,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8396,
+"query": "What is the most significant item of the deferred tax assets?",
+"doc": "acura-pharmaceuticals-inc_2019",
+"positive_page": 117,
+"hard_negative_page": 60,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8379,
+"query": "How much did the stock-based compensation expense in the general and administrative operations decreased from 2018 to 2019?",
+"doc": "acura-pharmaceuticals-inc_2019",
+"positive_page": 100,
+"hard_negative_page": 56,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8384,
+"query": "What is the ending outstanding number of vested RSUs in 2019?",
+"doc": "acura-pharmaceuticals-inc_2019",
+"positive_page": 114,
+"hard_negative_page": 69,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8357,
+"query": "When is revenue recognized?",
+"doc": "acura-pharmaceuticals-inc_2019",
+"positive_page": 107,
+"hard_negative_page": 59,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8374,
+"query": "What is the percentage increase in ending outstanding common stock purchase warrants from 2018 to 2019?",
+"doc": "acura-pharmaceuticals-inc_2019",
+"positive_page": 113,
+"hard_negative_page": 118,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8355,
+"query": "What is the increase in the cash and cash equivalents from 2018 and 2019?",
+"doc": "acura-pharmaceuticals-inc_2019",
+"positive_page": 57,
+"hard_negative_page": 93,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8385,
+"query": "What is the difference between ending outstanding balance of RSUs and Vested RSUs in 2018?",
+"doc": "acura-pharmaceuticals-inc_2019",
+"positive_page": 114,
+"hard_negative_page": 76,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8368,
+"query": "What is the percentage difference between the first and fourth quarter high in fiscal year 2019?",
+"doc": "acura-pharmaceuticals-inc_2019",
+"positive_page": 53,
+"hard_negative_page": 55,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8373,
+"query": "What is the difference between the ending outstanding common stock purchase warrants in 2018 and 2019?",
+"doc": "acura-pharmaceuticals-inc_2019",
+"positive_page": 113,
+"hard_negative_page": 118,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8386,
+"query": "What is the difference between the number of RSUs granted in 2019 and 2018?",
+"doc": "acura-pharmaceuticals-inc_2019",
+"positive_page": 114,
+"hard_negative_page": 74,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 3582,
+"query": "What is the change in Personnel-related items from 2018 to 2019?",
+"doc": "asm-international-nv_2019",
+"positive_page": 128,
+"hard_negative_page": 153,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 3648,
+"query": "Which year had the higher total research and development expense?",
+"doc": "asm-international-nv_2019",
+"positive_page": 138,
+"hard_negative_page": 36,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 3566,
+"query": "What is the  Net earnings from operations in 2018?",
+"doc": "asm-international-nv_2019",
+"positive_page": 139,
+"hard_negative_page": 34,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 3563,
+"query": "What is the percentage change in total personnel expenses from 2018 to 2019?",
+"doc": "asm-international-nv_2019",
+"positive_page": 139,
+"hard_negative_page": 138,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 3642,
+"query": "What is the change in total Current income tax expense from 2018 to 2019?",
+"doc": "asm-international-nv_2019",
+"positive_page": 136,
+"hard_negative_page": 110,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 3587,
+"query": "What are the components of total contractual obligations that are more than 100,000?",
+"doc": "asm-international-nv_2019",
+"positive_page": 132,
+"hard_negative_page": 109,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 3656,
+"query": "What is the change in current carrying amount of accounts receivable for 2018 to 2019?",
+"doc": "asm-international-nv_2019",
+"positive_page": 119,
+"hard_negative_page": 97,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 3595,
+"query": "How is revenue attributed in geographical reporting?",
+"doc": "asm-international-nv_2019",
+"positive_page": 135,
+"hard_negative_page": 16,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 3568,
+"query": "What is the change in Net earnings from operations from 2018 to 2019?",
+"doc": "asm-international-nv_2019",
+"positive_page": 139,
+"hard_negative_page": 34,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 3667,
+"query": "What is the average Backlog at the beginning of the year for both 2018 and 2019?",
+"doc": "asm-international-nv_2019",
+"positive_page": 35,
+"hard_negative_page": 34,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 3668,
+"query": "What is the percentage change in Bookings, excluding the settlement gains of first quarter 2019 to second quarter?",
+"doc": "asm-international-nv_2019",
+"positive_page": 35,
+"hard_negative_page": 17,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 3570,
+"query": "What is the schedule of repayment of the loan?",
+"doc": "asm-international-nv_2019",
+"positive_page": 149,
+"hard_negative_page": 166,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 3606,
+"query": "What is the major part of the obsolescence allowance?",
+"doc": "asm-international-nv_2019",
+"positive_page": 119,
+"hard_negative_page": 38,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 3593,
+"query": "What is the change in accounts payable from 2018 to 2019?",
+"doc": "asm-international-nv_2019",
+"positive_page": 129,
+"hard_negative_page": 146,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 3616,
+"query": "What is the R&D expense as a percentage of sales in 2019?",
+"doc": "asm-international-nv_2019",
+"positive_page": 36,
+"hard_negative_page": 58,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 5016,
+"query": "How much does goodwill account for the total?",
+"doc": "autodesk-inc_2019",
+"positive_page": 176,
+"hard_negative_page": 152,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 5029,
+"query": "How are the assets in the investment fund priced?",
+"doc": "autodesk-inc_2019",
+"positive_page": 184,
+"hard_negative_page": 186,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 4999,
+"query": "What is the average fair value of the shares vested for the period from 2017 to 2019?",
+"doc": "autodesk-inc_2019",
+"positive_page": 170,
+"hard_negative_page": 169,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 4986,
+"query": "What is the average ending goodwill for the 2 year period from 2018 to 2019?",
+"doc": "autodesk-inc_2019",
+"positive_page": 153,
+"hard_negative_page": 152,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 5030,
+"query": "How much of the total plan assets comprises cash in 2019?",
+"doc": "autodesk-inc_2019",
+"positive_page": 184,
+"hard_negative_page": 183,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 4998,
+"query": "What is the difference in the units of unvested restricted stock for 2019 and 2018?",
+"doc": "autodesk-inc_2019",
+"positive_page": 170,
+"hard_negative_page": 169,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 4989,
+"query": "What are the estimated useful lives of the assets?",
+"doc": "autodesk-inc_2019",
+"positive_page": 151,
+"hard_negative_page": 153,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 5018,
+"query": "At January 31, 2019, how many shares were available for future issuance?",
+"doc": "autodesk-inc_2019",
+"positive_page": 168,
+"hard_negative_page": 170,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 4993,
+"query": "What is the percentage of furniture and equipment in 2019 as a total of all the assets in 2019??",
+"doc": "autodesk-inc_2019",
+"positive_page": 151,
+"hard_negative_page": 145,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 5020,
+"query": "What was the 2017 expense for developed technologies, customer relationships, trade names, patents, and user lists?",
+"doc": "autodesk-inc_2019",
+"positive_page": 152,
+"hard_negative_page": 151,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 5019,
+"query": "What was the average price of issued shares in the fiscal year ended 2018?",
+"doc": "autodesk-inc_2019",
+"positive_page": 168,
+"hard_negative_page": 170,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 5017,
+"query": "What is the total cost of revenue for 2019?",
+"doc": "autodesk-inc_2019",
+"positive_page": 129,
+"hard_negative_page": 132,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 4980,
+"query": "How much did the expected long term rate of return on plan assets decrease by from 2017 to 2019?",
+"doc": "autodesk-inc_2019",
+"positive_page": 186,
+"hard_negative_page": 185,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 5014,
+"query": "What is the total amount of net tangible assets for PlanGrid and BuildingConnected?",
+"doc": "autodesk-inc_2019",
+"positive_page": 176,
+"hard_negative_page": 175,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 5031,
+"query": "What is the percentage change in insurance contracts between 2018 and 2019?",
+"doc": "autodesk-inc_2019",
+"positive_page": 184,
+"hard_negative_page": 157,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12124,
+"query": "What was the difference in amount as reported in 2017 between Total assets and Total liabilities?",
+"doc": "black-knight-financial-services-inc_2019",
+"positive_page": 89,
+"hard_negative_page": 74,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12217,
+"query": "How many years did the operating margin exceed 20.0%?",
+"doc": "black-knight-financial-services-inc_2019",
+"positive_page": 44,
+"hard_negative_page": 47,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12143,
+"query": "How many years did the purchase originations exceed $1,000 billion?",
+"doc": "black-knight-financial-services-inc_2019",
+"positive_page": 14,
+"hard_negative_page": 59,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12122,
+"query": "What were the net trade receivables as reported in 2017?",
+"doc": "black-knight-financial-services-inc_2019",
+"positive_page": 89,
+"hard_negative_page": 63,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12199,
+"query": "What was the total amount of Goodwill?",
+"doc": "black-knight-financial-services-inc_2019",
+"positive_page": 97,
+"hard_negative_page": 41,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12178,
+"query": "What was the difference in the reported amount in 2018 between net computer software and net deferred contract costs?",
+"doc": "black-knight-financial-services-inc_2019",
+"positive_page": 89,
+"hard_negative_page": 69,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12150,
+"query": "What was the percentage change in Total deferred tax liabilities between 2018 and 2019?",
+"doc": "black-knight-financial-services-inc_2019",
+"positive_page": 92,
+"hard_negative_page": 69,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12244,
+"query": "What was the amount of internally developed software in 2019?",
+"doc": "black-knight-financial-services-inc_2019",
+"positive_page": 78,
+"hard_negative_page": 64,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12223,
+"query": "What was the change in Total related party expenses, net between 2018 and 2019?",
+"doc": "black-knight-financial-services-inc_2019",
+"positive_page": 77,
+"hard_negative_page": 75,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12137,
+"query": "What was the change in Cash between 2018 and 2019?",
+"doc": "black-knight-financial-services-inc_2019",
+"positive_page": 63,
+"hard_negative_page": 48,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12164,
+"query": "How many years did current state income tax benefit exceed $8 million?",
+"doc": "black-knight-financial-services-inc_2019",
+"positive_page": 92,
+"hard_negative_page": 42,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12095,
+"query": "What was the amount of Land in 2018?",
+"doc": "black-knight-financial-services-inc_2019",
+"positive_page": 77,
+"hard_negative_page": 86,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12139,
+"query": "By whom was the U.S. mortgage loan origination market for purchase and refinance originations estimated by?",
+"doc": "black-knight-financial-services-inc_2019",
+"positive_page": 14,
+"hard_negative_page": 13,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12089,
+"query": "What were the data and analytic services in 2017?",
+"doc": "black-knight-financial-services-inc_2019",
+"positive_page": 77,
+"hard_negative_page": 47,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12161,
+"query": "Which years does the table provide information for the company's income tax expense (benefit)?",
+"doc": "black-knight-financial-services-inc_2019",
+"positive_page": 92,
+"hard_negative_page": 48,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9300,
+"query": "How many shares were purchased in 2019?",
+"doc": "calamp-corp_2019",
+"positive_page": 33,
+"hard_negative_page": 83,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9283,
+"query": "What was the change in Research and Development between 2018 and 2019?",
+"doc": "calamp-corp_2019",
+"positive_page": 85,
+"hard_negative_page": 13,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9257,
+"query": "What were the total Liabilities and Stockholders' Equity as reported?",
+"doc": "calamp-corp_2019",
+"positive_page": 68,
+"hard_negative_page": 56,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9276,
+"query": "What is the percentage change between Accounts Payable to Supplier A from 2018 to 2019?",
+"doc": "calamp-corp_2019",
+"positive_page": 71,
+"hard_negative_page": 39,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9321,
+"query": "How much do the top 3 components add up to?",
+"doc": "calamp-corp_2019",
+"positive_page": 81,
+"hard_negative_page": 6,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9289,
+"query": "What did ThinxNet do in August 2018?",
+"doc": "calamp-corp_2019",
+"positive_page": 74,
+"hard_negative_page": 75,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9332,
+"query": "What was the balance of deferred income tax assets at March 1,2018?",
+"doc": "calamp-corp_2019",
+"positive_page": 68,
+"hard_negative_page": 81,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9312,
+"query": "What do the amounts under \"Other\" represnet?",
+"doc": "calamp-corp_2019",
+"positive_page": 89,
+"hard_negative_page": 87,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9299,
+"query": "What are the Purchase Obligations as a percentage of the total contractual obligations?",
+"doc": "calamp-corp_2019",
+"positive_page": 48,
+"hard_negative_page": 33,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9331,
+"query": "What was the balance of deferred income tax assets at February 28, 2018?",
+"doc": "calamp-corp_2019",
+"positive_page": 68,
+"hard_negative_page": 81,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9307,
+"query": "What were other factors that caused the decrease in adjusted EBITDA for Telematics Systems other than lower revenues and impact of high margin revenue earned?",
+"doc": "calamp-corp_2019",
+"positive_page": 42,
+"hard_negative_page": 45,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9267,
+"query": "How much were software in 2019?",
+"doc": "calamp-corp_2019",
+"positive_page": 73,
+"hard_negative_page": 45,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9282,
+"query": "How much was the cost of revenues in 2019?",
+"doc": "calamp-corp_2019",
+"positive_page": 85,
+"hard_negative_page": 39,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9266,
+"query": "How much were leasehold improvements in 2019?",
+"doc": "calamp-corp_2019",
+"positive_page": 73,
+"hard_negative_page": 89,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9280,
+"query": "As of February 28,2019, how much unrecognized stock-based compensation cost related to non-vested equity awards were there?",
+"doc": "calamp-corp_2019",
+"positive_page": 85,
+"hard_negative_page": 82,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11639,
+"query": "What was the reason for difference between he statutory federal income tax rate and the Company\u2019s effective tax rate in 2019, 2018 and 2017?",
+"doc": "everbridge-inc_2019",
+"positive_page": 127,
+"hard_negative_page": 34,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11615,
+"query": "What was the 2022 Notes cap price?",
+"doc": "everbridge-inc_2019",
+"positive_page": 121,
+"hard_negative_page": 64,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11612,
+"query": "What is the average Carrying Value for the period December 31, 2019 to December 31, 2018?",
+"doc": "everbridge-inc_2019",
+"positive_page": 121,
+"hard_negative_page": 108,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11577,
+"query": "How much was the market premium at December 31, 2019?",
+"doc": "everbridge-inc_2019",
+"positive_page": 120,
+"hard_negative_page": 117,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11618,
+"query": "What was the % of revenue in 2019 and 2018?",
+"doc": "everbridge-inc_2019",
+"positive_page": 56,
+"hard_negative_page": 55,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11598,
+"query": "What is the change in Cash provided by operating activities from December 31, 2019 to December 31, 2018?",
+"doc": "everbridge-inc_2019",
+"positive_page": 63,
+"hard_negative_page": 92,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11658,
+"query": "In which year was Net cash provided by operating activities less than 5,000 thousands?",
+"doc": "everbridge-inc_2019",
+"positive_page": 61,
+"hard_negative_page": 92,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11595,
+"query": "Where is foreign earnings reinvested?",
+"doc": "everbridge-inc_2019",
+"positive_page": 63,
+"hard_negative_page": 129,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11590,
+"query": "What caused the decrease in gross margin percentage?",
+"doc": "everbridge-inc_2019",
+"positive_page": 57,
+"hard_negative_page": 55,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11572,
+"query": "What was the accrued interest and penalties in 2019, 2018 and 2017 respectively?",
+"doc": "everbridge-inc_2019",
+"positive_page": 129,
+"hard_negative_page": 104,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11561,
+"query": "What is the change in the % of revenue from 2018 to 2019?",
+"doc": "everbridge-inc_2019",
+"positive_page": 56,
+"hard_negative_page": 55,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11609,
+"query": "What is the change in the % of revenue from 2018 to 2019?",
+"doc": "everbridge-inc_2019",
+"positive_page": 56,
+"hard_negative_page": 55,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11607,
+"query": "What was the average General and administrative expense for 2018 and 2019?",
+"doc": "everbridge-inc_2019",
+"positive_page": 56,
+"hard_negative_page": 58,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11555,
+"query": "What is the change in the % of revenue?",
+"doc": "everbridge-inc_2019",
+"positive_page": 58,
+"hard_negative_page": 55,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11640,
+"query": "In which year was State income tax expense, net of federal tax effect less than (1,000) thousands?",
+"doc": "everbridge-inc_2019",
+"positive_page": 127,
+"hard_negative_page": 128,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 5994,
+"query": "What are the respective values of operating lease obligations that are less than one year and between 2-5 years?",
+"doc": "finjan-holding-inc_2019",
+"positive_page": 36,
+"hard_negative_page": 60,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 6002,
+"query": "What is the percentage change in the company's asset-backed short term investments between 2018 and 2019?",
+"doc": "finjan-holding-inc_2019",
+"positive_page": 57,
+"hard_negative_page": 35,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 6007,
+"query": "What are the respective total income before tax in 2017 and 2018?",
+"doc": "finjan-holding-inc_2019",
+"positive_page": 75,
+"hard_negative_page": 34,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 6068,
+"query": "What is the average risk-free rate in 2018 and 2019?",
+"doc": "finjan-holding-inc_2019",
+"positive_page": 74,
+"hard_negative_page": 54,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 6008,
+"query": "What is the percentage change in total income before tax between 2017 and 2018?",
+"doc": "finjan-holding-inc_2019",
+"positive_page": 75,
+"hard_negative_page": 34,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 6075,
+"query": "What is the average total other liabilities in 2018 and 2019?",
+"doc": "finjan-holding-inc_2019",
+"positive_page": 59,
+"hard_negative_page": 46,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 6042,
+"query": "What are the respective values of other prepaid expenses and other current assets in 2019 and 2018?",
+"doc": "finjan-holding-inc_2019",
+"positive_page": 58,
+"hard_negative_page": 34,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 6064,
+"query": "What are the respective expected terms of the 2018 and 2019 employee grants?",
+"doc": "finjan-holding-inc_2019",
+"positive_page": 74,
+"hard_negative_page": 73,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 5996,
+"query": "What is the value of Finjan Blue future commitment that are due in less than one year as a percentage of the total contractual obligations?",
+"doc": "finjan-holding-inc_2019",
+"positive_page": 36,
+"hard_negative_page": 47,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 6037,
+"query": "What is the average number of outstanding options as at December 31, 2017 and 2018?",
+"doc": "finjan-holding-inc_2019",
+"positive_page": 73,
+"hard_negative_page": 46,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 6036,
+"query": "What are the respective outstanding and exercisable options at December 31, 2019?",
+"doc": "finjan-holding-inc_2019",
+"positive_page": 73,
+"hard_negative_page": 74,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 6047,
+"query": "What are the respective fair value of the warrant liability and interest expense in 2018?",
+"doc": "finjan-holding-inc_2019",
+"positive_page": 34,
+"hard_negative_page": 54,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 6055,
+"query": "What is the average expected life upon 2018 expiration?",
+"doc": "finjan-holding-inc_2019",
+"positive_page": 54,
+"hard_negative_page": 73,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 6020,
+"query": "What is the number of unvested Restricted Stock Units as a percentage of the total Weighted-average common shares, diluted in 2017?",
+"doc": "finjan-holding-inc_2019",
+"positive_page": 55,
+"hard_negative_page": 74,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 6058,
+"query": "Where is revenue in 2019 derived from?",
+"doc": "finjan-holding-inc_2019",
+"positive_page": 33,
+"hard_negative_page": 34,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8165,
+"query": "What was the reason for the unrealized losses in 2018?",
+"doc": "first-solar-inc_2019",
+"positive_page": 112,
+"hard_negative_page": 113,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8178,
+"query": "What were the reasons for the unrealized losses as at 31 December 2018?",
+"doc": "first-solar-inc_2019",
+"positive_page": 110,
+"hard_negative_page": 113,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8232,
+"query": "How much will depreciation expense decrease as a result of the revision in useful life?",
+"doc": "first-solar-inc_2019",
+"positive_page": 115,
+"hard_negative_page": 99,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8198,
+"query": "When will production start-up expense be higher?",
+"doc": "first-solar-inc_2019",
+"positive_page": 70,
+"hard_negative_page": 106,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8207,
+"query": "What are the reasons for the increase in cash provided by operating activities in 2019?",
+"doc": "first-solar-inc_2019",
+"positive_page": 76,
+"hard_negative_page": 95,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8245,
+"query": "What is the percentage of net sales in 2019?",
+"doc": "first-solar-inc_2019",
+"positive_page": 69,
+"hard_negative_page": 67,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8201,
+"query": "What is the value of money market funds as of December 31, 2019?",
+"doc": "first-solar-inc_2019",
+"positive_page": 124,
+"hard_negative_page": 109,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8219,
+"query": "What is the interest rate of the term loan?",
+"doc": "first-solar-inc_2019",
+"positive_page": 114,
+"hard_negative_page": 129,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8184,
+"query": "How much distribution was received from OpCo in 2018?",
+"doc": "first-solar-inc_2019",
+"positive_page": 116,
+"hard_negative_page": 7,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8222,
+"query": "How much was the increase in prepaid expenses from 2018 to 2019?",
+"doc": "first-solar-inc_2019",
+"positive_page": 114,
+"hard_negative_page": 95,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8164,
+"query": "What is the amount of unrealized losses from restricted investments at the end of 2018?",
+"doc": "first-solar-inc_2019",
+"positive_page": 112,
+"hard_negative_page": 113,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8197,
+"query": "What are components of production start-up expense?",
+"doc": "first-solar-inc_2019",
+"positive_page": 70,
+"hard_negative_page": 105,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8228,
+"query": "What is the difference in the total derivative instruments between other assets and other current liabilities?",
+"doc": "first-solar-inc_2019",
+"positive_page": 118,
+"hard_negative_page": 119,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8186,
+"query": "How much did the deferred rent decrease from 2018 to 2019?",
+"doc": "first-solar-inc_2019",
+"positive_page": 116,
+"hard_negative_page": 140,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8234,
+"query": "What was the increase in machinery and equipment from 2018 to 2019?",
+"doc": "first-solar-inc_2019",
+"positive_page": 115,
+"hard_negative_page": 99,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11050,
+"query": "What is the definition of deferred revenues?",
+"doc": "fitbit-inc_2019",
+"positive_page": 85,
+"hard_negative_page": 66,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11099,
+"query": "What is the difference in the balance at end of year between 2018 and 2019?",
+"doc": "fitbit-inc_2019",
+"positive_page": 101,
+"hard_negative_page": 86,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11084,
+"query": "What are the years that have tax at federal statutory rate of 21.0%?",
+"doc": "fitbit-inc_2019",
+"positive_page": 99,
+"hard_negative_page": 30,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11063,
+"query": "What is the percentage constitution of revenue from the United States for 2019?",
+"doc": "fitbit-inc_2019",
+"positive_page": 103,
+"hard_negative_page": 98,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11098,
+"query": "What is the average additions based on tax positions related to prior year from 2017-2019?",
+"doc": "fitbit-inc_2019",
+"positive_page": 101,
+"hard_negative_page": 99,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11076,
+"query": "What is the percentage change for net cash provided by financing activities from 2017 to 2018?",
+"doc": "fitbit-inc_2019",
+"positive_page": 42,
+"hard_negative_page": 53,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11082,
+"query": "What is the average net cash provided by investing activities for 2018 and 2019?",
+"doc": "fitbit-inc_2019",
+"positive_page": 53,
+"hard_negative_page": 42,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11056,
+"query": "What does 'Devices sold' represent?",
+"doc": "fitbit-inc_2019",
+"positive_page": 44,
+"hard_negative_page": 40,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11053,
+"query": "What is the difference in the ending balances between 2018 and 2019?",
+"doc": "fitbit-inc_2019",
+"positive_page": 85,
+"hard_negative_page": 88,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11067,
+"query": "What model is used to estimate the fair value of RSUs with market conditions?",
+"doc": "fitbit-inc_2019",
+"positive_page": 97,
+"hard_negative_page": 58,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11054,
+"query": "What is the average deferral of revenues from 2017-2019?",
+"doc": "fitbit-inc_2019",
+"positive_page": 85,
+"hard_negative_page": 50,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11078,
+"query": "What factors led to net cash used in operating activities of $156.8 million in 2019?",
+"doc": "fitbit-inc_2019",
+"positive_page": 53,
+"hard_negative_page": 42,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11077,
+"query": "Why did the days sales outstanding in accounts receivable increased from 70 days to 74 days between 2018 and 2019?",
+"doc": "fitbit-inc_2019",
+"positive_page": 53,
+"hard_negative_page": 87,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11044,
+"query": "What is the Company's valuation allowance against its U.S deferred tax assets as of December 31, 2019?",
+"doc": "fitbit-inc_2019",
+"positive_page": 100,
+"hard_negative_page": 101,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11094,
+"query": "What is the average total liabilities for 2018 and 2019?",
+"doc": "fitbit-inc_2019",
+"positive_page": 81,
+"hard_negative_page": 66,
+"ambiguous_text": true
+},
+{
+"source": "TAT-DQA",
+"query_id": 12387,
+"query": "What is the average net cash provided by operating activities for 2018 and 2019?",
+"doc": "godaddy-inc_2019",
+"positive_page": 75,
+"hard_negative_page": 92,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12398,
+"query": "What is the hosting and presence revenue for each financial year in chronological order?",
+"doc": "godaddy-inc_2019",
+"positive_page": 70,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12368,
+"query": "How much was the derivative liabilities as at December 31, 2018?",
+"doc": "godaddy-inc_2019",
+"positive_page": 114,
+"hard_negative_page": 104,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12374,
+"query": "What financial items does reconciliation of total bookings consist of?",
+"doc": "godaddy-inc_2019",
+"positive_page": 65,
+"hard_negative_page": 68,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12390,
+"query": "What are the 3 types of non-current deferred revenue?",
+"doc": "godaddy-inc_2019",
+"positive_page": 114,
+"hard_negative_page": 94,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12386,
+"query": "What is the net cash provided by operating activities for year ended 2018?",
+"doc": "godaddy-inc_2019",
+"positive_page": 75,
+"hard_negative_page": 92,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12382,
+"query": "What is the average net property and equipment for 2018 and 2019 Internationally?",
+"doc": "godaddy-inc_2019",
+"positive_page": 127,
+"hard_negative_page": 64,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12370,
+"query": "What is the average accrued payroll and employee benefits for 2018 and 2019?",
+"doc": "godaddy-inc_2019",
+"positive_page": 114,
+"hard_negative_page": 93,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12411,
+"query": "What is the change in the average U.S. income from continuing operations before income taxes between 2017-2018 and 2018-2019?",
+"doc": "godaddy-inc_2019",
+"positive_page": 122,
+"hard_negative_page": 87,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12403,
+"query": "Which 2 geographic segments are listed in the table?",
+"doc": "godaddy-inc_2019",
+"positive_page": 127,
+"hard_negative_page": 100,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12372,
+"query": "What is the total bookings for each financial year listed, in chronological order?",
+"doc": "godaddy-inc_2019",
+"positive_page": 64,
+"hard_negative_page": 65,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12407,
+"query": "What is the change in the average U.S. revenue between 2017-2018 and 2018-2019?",
+"doc": "godaddy-inc_2019",
+"positive_page": 127,
+"hard_negative_page": 70,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12416,
+"query": "What is the 2018 accumulated depreciation and amortization expense excluding the property and equipment depreciation and amortization expense?",
+"doc": "godaddy-inc_2019",
+"positive_page": 97,
+"hard_negative_page": 73,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12371,
+"query": "What is the average derivative liabilities for 2018 and 2019?",
+"doc": "godaddy-inc_2019",
+"positive_page": 114,
+"hard_negative_page": 117,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12401,
+"query": "What is the average hosting and presence revenue for 2018 and 2019?",
+"doc": "godaddy-inc_2019",
+"positive_page": 70,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 565,
+"query": "What was the percentage change in the Life, accident and health earned premiums, net from 2018 to 2019?",
+"doc": "hc2-holdings-inc_2019",
+"positive_page": 75,
+"hard_negative_page": 109,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 483,
+"query": "What was the percentage decrease in NAV in 2019?",
+"doc": "hc2-holdings-inc_2019",
+"positive_page": 77,
+"hard_negative_page": 78,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 551,
+"query": "What is the average cash used in investing activities for 2018 and 2019?",
+"doc": "hc2-holdings-inc_2019",
+"positive_page": 87,
+"hard_negative_page": 114,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 527,
+"query": "What is the total property, plant and equipment in 2019?",
+"doc": "hc2-holdings-inc_2019",
+"positive_page": 146,
+"hard_negative_page": 134,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 537,
+"query": "Where is the broadcast revenue generated from?",
+"doc": "hc2-holdings-inc_2019",
+"positive_page": 134,
+"hard_negative_page": 77,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 488,
+"query": "What was the net revenue for the year ended December 31, 2018?",
+"doc": "hc2-holdings-inc_2019",
+"positive_page": 74,
+"hard_negative_page": 75,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 500,
+"query": "What is the percentage change in the income from equity investees from 2018 to 2019?",
+"doc": "hc2-holdings-inc_2019",
+"positive_page": 78,
+"hard_negative_page": 72,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 534,
+"query": "What caused the decrease in adjusted EBITDA?",
+"doc": "hc2-holdings-inc_2019",
+"positive_page": 81,
+"hard_negative_page": 78,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 578,
+"query": "What was the average cost of revenue for 2018 and 2019?",
+"doc": "hc2-holdings-inc_2019",
+"positive_page": 75,
+"hard_negative_page": 73,
+"ambiguous_text": true
+},
+{
+"source": "TAT-DQA",
+"query_id": 544,
+"query": "What is the change in the Weighted-average common basic stock outstanding from 2018 to 2019?",
+"doc": "hc2-holdings-inc_2019",
+"positive_page": 175,
+"hard_negative_page": 113,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 521,
+"query": "What is the average actuarial (gain) loss for 2018 and 2019?",
+"doc": "hc2-holdings-inc_2019",
+"positive_page": 163,
+"hard_negative_page": 162,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 494,
+"query": "What was the average cost of revenue for 2018 and 2019?",
+"doc": "hc2-holdings-inc_2019",
+"positive_page": 74,
+"hard_negative_page": 75,
+"ambiguous_text": true
+},
+{
+"source": "TAT-DQA",
+"query_id": 536,
+"query": "What does the network distribution revenue consist of?",
+"doc": "hc2-holdings-inc_2019",
+"positive_page": 134,
+"hard_negative_page": 26,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 563,
+"query": "What was the net investment income in December 2019?",
+"doc": "hc2-holdings-inc_2019",
+"positive_page": 75,
+"hard_negative_page": 140,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 560,
+"query": "What is the average telecommunications installation revenue for 2018 and 2019?",
+"doc": "hc2-holdings-inc_2019",
+"positive_page": 131,
+"hard_negative_page": 133,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11883,
+"query": "Where is the company's corporate headquarters located?",
+"doc": "nanthealth-inc_2019",
+"positive_page": 78,
+"hard_negative_page": 29,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11851,
+"query": "What is the percentage change in net loss between 2018 and 2019?",
+"doc": "nanthealth-inc_2019",
+"positive_page": 106,
+"hard_negative_page": 86,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11884,
+"query": "What are the respective types of facilities in Boston and Panama City?",
+"doc": "nanthealth-inc_2019",
+"positive_page": 78,
+"hard_negative_page": 80,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11858,
+"query": "What is the average number of units forfeited in 2017 and 2018?",
+"doc": "nanthealth-inc_2019",
+"positive_page": 142,
+"hard_negative_page": 140,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11864,
+"query": "What is the total fair value of related party 5.5% convertible senior notes due December 15, 2021 in 2018 and 2019?",
+"doc": "nanthealth-inc_2019",
+"positive_page": 131,
+"hard_negative_page": 130,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11881,
+"query": "What is the average gross carrying amounts of Trade Name and Developed Technologies in 2019?",
+"doc": "nanthealth-inc_2019",
+"positive_page": 124,
+"hard_negative_page": 90,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11880,
+"query": "What is the average gross carrying amounts of Customer Relationships and Developed Technologies in 2019?",
+"doc": "nanthealth-inc_2019",
+"positive_page": 124,
+"hard_negative_page": 90,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11862,
+"query": "What is the average fair value of related party and other 5.5% convertible senior notes due December 15, 2021 in 2019?",
+"doc": "nanthealth-inc_2019",
+"positive_page": 131,
+"hard_negative_page": 130,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11867,
+"query": "What are the respective other current assets in 2018 and 2019?",
+"doc": "nanthealth-inc_2019",
+"positive_page": 123,
+"hard_negative_page": 104,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11872,
+"query": "What are the respective stock options outstanding and exercisable at December 31, 2019?",
+"doc": "nanthealth-inc_2019",
+"positive_page": 142,
+"hard_negative_page": 141,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11889,
+"query": "What is the value of other gross proceeds as of December 31, 2019?",
+"doc": "nanthealth-inc_2019",
+"positive_page": 128,
+"hard_negative_page": 98,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11846,
+"query": "What are the respective software and hardware related revenue in 2018 and 2019?",
+"doc": "nanthealth-inc_2019",
+"positive_page": 92,
+"hard_negative_page": 105,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11854,
+"query": "What are the respective number of units granted and vested in 2018?",
+"doc": "nanthealth-inc_2019",
+"positive_page": 142,
+"hard_negative_page": 140,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11853,
+"query": "What are the respective number of units granted and vested in 2017?",
+"doc": "nanthealth-inc_2019",
+"positive_page": 142,
+"hard_negative_page": 140,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11843,
+"query": "What is the total value of computer equipment and software at the end of 2018 and 2019 altogether?",
+"doc": "nanthealth-inc_2019",
+"positive_page": 124,
+"hard_negative_page": 90,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11144,
+"query": "What is the average revenue from New Zealand for 2018 and 2019?",
+"doc": "national-storage-reit_2019",
+"positive_page": 42,
+"hard_negative_page": 35,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11103,
+"query": "What was the leasehold external and internal valuation in 2019?",
+"doc": "national-storage-reit_2019",
+"positive_page": 49,
+"hard_negative_page": 39,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11130,
+"query": "What determines the recoverable amount of the listed group?",
+"doc": "national-storage-reit_2019",
+"positive_page": 48,
+"hard_negative_page": 52,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11129,
+"query": "What is the change in Other intangible assets Amortisation 2018 to 2019?",
+"doc": "national-storage-reit_2019",
+"positive_page": 47,
+"hard_negative_page": 48,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11101,
+"query": "What is the number of freehold investment properties on which the Group has obtained external valuations?",
+"doc": "national-storage-reit_2019",
+"positive_page": 49,
+"hard_negative_page": 48,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11110,
+"query": "What is represented by allowance for expected credit losses?",
+"doc": "national-storage-reit_2019",
+"positive_page": 45,
+"hard_negative_page": 53,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11146,
+"query": "What was the total number of acquisitions in FY19?",
+"doc": "national-storage-reit_2019",
+"positive_page": 11,
+"hard_negative_page": 18,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11141,
+"query": "How many business segments were present in 2019 and 2018?",
+"doc": "national-storage-reit_2019",
+"positive_page": 42,
+"hard_negative_page": 2,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11104,
+"query": "What was the change in the leasehold external valuation % from 2018 to 2019?",
+"doc": "national-storage-reit_2019",
+"positive_page": 49,
+"hard_negative_page": 39,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11115,
+"query": "What is the change in Other receivables from 2018 to 2019?",
+"doc": "national-storage-reit_2019",
+"positive_page": 44,
+"hard_negative_page": 52,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11105,
+"query": "What is the average freehold internal valuation for 2018 and 2019?",
+"doc": "national-storage-reit_2019",
+"positive_page": 49,
+"hard_negative_page": 48,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11158,
+"query": "In which year was the Closing balance at 30 June less than 11,000 thousands?",
+"doc": "national-storage-reit_2019",
+"positive_page": 51,
+"hard_negative_page": 48,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11168,
+"query": "In which year was Assets held for sale less than 2,000 thousands?",
+"doc": "national-storage-reit_2019",
+"positive_page": 49,
+"hard_negative_page": 47,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11156,
+"query": "What was the average Capital contribution / acquisition of shareholding in associates for 2018 and 2019?",
+"doc": "national-storage-reit_2019",
+"positive_page": 51,
+"hard_negative_page": 27,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 11122,
+"query": "What was the amount of equity raising done by the Group in 2018?",
+"doc": "national-storage-reit_2019",
+"positive_page": 51,
+"hard_negative_page": 27,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9627,
+"query": "What is the percentage change in the company's money market funds between 2018 and 2019?",
+"doc": "ringcentral_2019",
+"positive_page": 70,
+"hard_negative_page": 40,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9683,
+"query": "What are the respective percentage of total revenue earned from North America in 2018 and 2019?",
+"doc": "ringcentral_2019",
+"positive_page": 67,
+"hard_negative_page": 45,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9648,
+"query": "What are the factors influencing the cost of revenues and gross margins in 2019?",
+"doc": "ringcentral_2019",
+"positive_page": 46,
+"hard_negative_page": 44,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9653,
+"query": "What is the percentage change in outstanding RSUs between December 31, 2016 and December 31, 2017?",
+"doc": "ringcentral_2019",
+"positive_page": 80,
+"hard_negative_page": 69,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9680,
+"query": "What is the average share-based compensation expense spent on sales and marketing per year between 2017 to 2019?",
+"doc": "ringcentral_2019",
+"positive_page": 78,
+"hard_negative_page": 48,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9645,
+"query": "What is the average increases related to current year tax positions between 2017 to 2019?",
+"doc": "ringcentral_2019",
+"positive_page": 83,
+"hard_negative_page": 68,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9652,
+"query": "As of December 31, 2019 and 2018, what are the respective remaining weighted-average vesting periods of  unrecognized share-based compensation expense, net of estimated forfeitures, related to RSUs?",
+"doc": "ringcentral_2019",
+"positive_page": 80,
+"hard_negative_page": 79,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9626,
+"query": "What is the total value of money market funds in 2018 and 2019?",
+"doc": "ringcentral_2019",
+"positive_page": 70,
+"hard_negative_page": 56,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9664,
+"query": "What are the respective operating margin performance goal in Q1 and Q2?",
+"doc": "ringcentral_2019",
+"positive_page": 109,
+"hard_negative_page": 111,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9677,
+"query": "What are the respective share-based compensation for sales and marketing in 2018 and 2019?",
+"doc": "ringcentral_2019",
+"positive_page": 78,
+"hard_negative_page": 48,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9674,
+"query": "What is the average offering grant date fair value of ESPP rights between 2017 to 2019?",
+"doc": "ringcentral_2019",
+"positive_page": 80,
+"hard_negative_page": 87,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9654,
+"query": "What is the percentage change in outstanding RSUs between December 31, 2017 and December 31, 2018?",
+"doc": "ringcentral_2019",
+"positive_page": 80,
+"hard_negative_page": 69,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9675,
+"query": "What are the respective share-based compensation for cost of revenues in 2018 and 2019?",
+"doc": "ringcentral_2019",
+"positive_page": 78,
+"hard_negative_page": 48,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9684,
+"query": "What is the change in percentage of total revenue earned in North America between 2017 and 2018?",
+"doc": "ringcentral_2019",
+"positive_page": 67,
+"hard_negative_page": 45,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 9633,
+"query": "What is the percentage change in the number of outstanding options between December 31, 2016 and 2017?",
+"doc": "ringcentral_2019",
+"positive_page": 79,
+"hard_negative_page": 74,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 462,
+"query": "How much is the research and development expenses for the year ended 2018?",
+"doc": "shopify-inc_2019",
+"positive_page": 142,
+"hard_negative_page": 148,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 422,
+"query": "What is the 2019 year ended cost of subscription solutions?",
+"doc": "shopify-inc_2019",
+"positive_page": 141,
+"hard_negative_page": 147,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 465,
+"query": "What is the average research and development expenses for 2017 and 2018?",
+"doc": "shopify-inc_2019",
+"positive_page": 142,
+"hard_negative_page": 148,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 414,
+"query": "What is the average anti-dilutive restricted share units for 2018 and 2019?",
+"doc": "shopify-inc_2019",
+"positive_page": 122,
+"hard_negative_page": 117,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 386,
+"query": "What is the general and administrative expenses for year ended 2019 ?",
+"doc": "shopify-inc_2019",
+"positive_page": 143,
+"hard_negative_page": 148,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 374,
+"query": "What is the expected volatility as at December 31, 2019?",
+"doc": "shopify-inc_2019",
+"positive_page": 118,
+"hard_negative_page": 152,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 446,
+"query": "What is the gross profit as at year ended December 31, 2017?",
+"doc": "shopify-inc_2019",
+"positive_page": 141,
+"hard_negative_page": 138,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 417,
+"query": "What is the accumulated other comprehensive income at the beginning of 2019?",
+"doc": "shopify-inc_2019",
+"positive_page": 119,
+"hard_negative_page": 94,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 407,
+"query": "What is the cost of acquired technology as at December 31, 2018?",
+"doc": "shopify-inc_2019",
+"positive_page": 111,
+"hard_negative_page": 125,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 416,
+"query": "What information does the table show?",
+"doc": "shopify-inc_2019",
+"positive_page": 119,
+"hard_negative_page": 145,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 421,
+"query": "What is the average reclassification of sales and marketing for 2018 and 2019?",
+"doc": "shopify-inc_2019",
+"positive_page": 119,
+"hard_negative_page": 148,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 455,
+"query": "What is the average total liabilities for 2018 and 2019?",
+"doc": "shopify-inc_2019",
+"positive_page": 152,
+"hard_negative_page": 92,
+"ambiguous_text": true
+},
+{
+"source": "TAT-DQA",
+"query_id": 368,
+"query": "What is the 2019 year end total external revenue in United States?",
+"doc": "shopify-inc_2019",
+"positive_page": 123,
+"hard_negative_page": 139,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 448,
+"query": "Between year ended 2017 and 2018, which year had higher gross profit?",
+"doc": "shopify-inc_2019",
+"positive_page": 141,
+"hard_negative_page": 138,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 445,
+"query": "What is the gross profit as at year ended December 31, 2018?",
+"doc": "shopify-inc_2019",
+"positive_page": 141,
+"hard_negative_page": 138,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 13261,
+"query": "What does an assurance-type warranty provide?",
+"doc": "sunpower-corporation_2019",
+"positive_page": 136,
+"hard_negative_page": 80,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 13226,
+"query": "What is the share of earnings from equity investments accounted for under the equity method reflected as?",
+"doc": "sunpower-corporation_2019",
+"positive_page": 138,
+"hard_negative_page": 131,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 13223,
+"query": "Which year has the lowest interest income?",
+"doc": "sunpower-corporation_2019",
+"positive_page": 75,
+"hard_negative_page": 97,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 13245,
+"query": "Which year was the net cash used in operating activities the highest?",
+"doc": "sunpower-corporation_2019",
+"positive_page": 84,
+"hard_negative_page": 85,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 13241,
+"query": "What is the percentage change in dilutive weighted-average common shares from 2017 to 2019?",
+"doc": "sunpower-corporation_2019",
+"positive_page": 151,
+"hard_negative_page": 152,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 13264,
+"query": "In which years is accrued warranty activities recorded for?",
+"doc": "sunpower-corporation_2019",
+"positive_page": 136,
+"hard_negative_page": 195,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 13235,
+"query": "What was the percentage change of the balance at the end of the period from 2018 to 2019?",
+"doc": "sunpower-corporation_2019",
+"positive_page": 149,
+"hard_negative_page": 136,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 13232,
+"query": "What events would cause a change in unrecognized tax benefits?",
+"doc": "sunpower-corporation_2019",
+"positive_page": 149,
+"hard_negative_page": 150,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 13258,
+"query": "What was the change in federal deferred tax  benefit from 2018 to 2019?",
+"doc": "sunpower-corporation_2019",
+"positive_page": 147,
+"hard_negative_page": 137,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 13254,
+"query": "In which years was the income taxes recorded for?",
+"doc": "sunpower-corporation_2019",
+"positive_page": 147,
+"hard_negative_page": 112,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 13248,
+"query": "What are the components of the fees incurred?",
+"doc": "sunpower-corporation_2019",
+"positive_page": 237,
+"hard_negative_page": 238,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 13228,
+"query": "Which year is the total equity investment with fair value option higher?",
+"doc": "sunpower-corporation_2019",
+"positive_page": 138,
+"hard_negative_page": 130,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 13247,
+"query": "What is the percentage change of net cash provided by financing activities from 2017 to 2018?",
+"doc": "sunpower-corporation_2019",
+"positive_page": 84,
+"hard_negative_page": 85,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 13231,
+"query": "What would be the result if unrecognized tax benefits in 2019 and 2018 become recognized?",
+"doc": "sunpower-corporation_2019",
+"positive_page": 149,
+"hard_negative_page": 150,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 13237,
+"query": "What does potentially dilutive securities consist of?",
+"doc": "sunpower-corporation_2019",
+"positive_page": 151,
+"hard_negative_page": 152,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12354,
+"query": "What is the percentage growth in revenue from FY 2018 to FY 2019?",
+"doc": "tata-consultancy-services-ltd_2019",
+"positive_page": 67,
+"hard_negative_page": 68,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12326,
+"query": "On what basis is shareholding consolidated?",
+"doc": "tata-consultancy-services-ltd_2019",
+"positive_page": 56,
+"hard_negative_page": 91,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12304,
+"query": "What is the change in consolidated Capital Expenditure on R&D and innovation between FY 2018 and FY 2019?",
+"doc": "tata-consultancy-services-ltd_2019",
+"positive_page": 45,
+"hard_negative_page": 76,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12351,
+"query": "What is the average % increase in remuneration in the financial year for the Director, Chief Executive Officer, Chief Financial Officer and Company Secretary?",
+"doc": "tata-consultancy-services-ltd_2019",
+"positive_page": 42,
+"hard_negative_page": 174,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12307,
+"query": "What is the Sitting Fees for attending board/ committee meetings for V Thyagarajan?",
+"doc": "tata-consultancy-services-ltd_2019",
+"positive_page": 58,
+"hard_negative_page": 83,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12301,
+"query": "What body certifies the R&D centers?",
+"doc": "tata-consultancy-services-ltd_2019",
+"positive_page": 45,
+"hard_negative_page": 44,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12296,
+"query": "What is the most expensive currency?",
+"doc": "tata-consultancy-services-ltd_2019",
+"positive_page": 67,
+"hard_negative_page": 17,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12306,
+"query": "What is the Sitting Fees for attending board/ committee meetings for Aman Mehta?",
+"doc": "tata-consultancy-services-ltd_2019",
+"positive_page": 58,
+"hard_negative_page": 78,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12325,
+"query": "Why are datewise changes in shareholding not indicated?",
+"doc": "tata-consultancy-services-ltd_2019",
+"positive_page": 56,
+"hard_negative_page": 55,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12305,
+"query": "What is the percentage change for consolidated Innovation center expenditure between FY 2018 and FY 2019?",
+"doc": "tata-consultancy-services-ltd_2019",
+"positive_page": 45,
+"hard_negative_page": 64,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12321,
+"query": "What is the number of existing shareholding accounts as on March 31, 2019?",
+"doc": "tata-consultancy-services-ltd_2019",
+"positive_page": 90,
+"hard_negative_page": 92,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12365,
+"query": "What is the difference in commission between O P Bhatt and Dr Ron Sommer?",
+"doc": "tata-consultancy-services-ltd_2019",
+"positive_page": 83,
+"hard_negative_page": 42,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12358,
+"query": "What portion of total unconsolidated revenue in FY 2019 constitutes of export revenue?",
+"doc": "tata-consultancy-services-ltd_2019",
+"positive_page": 45,
+"hard_negative_page": 193,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12308,
+"query": "What is the Sitting Fees for attending board/ committee meetings for O P Bhatt?",
+"doc": "tata-consultancy-services-ltd_2019",
+"positive_page": 58,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 12350,
+"query": "What is the difference between the percentage increase in the median remuneration of employees and managerial remuneration for the financial year?",
+"doc": "tata-consultancy-services-ltd_2019",
+"positive_page": 42,
+"hard_negative_page": 43,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8915,
+"query": "Which years does the table provide information for the computations of basic and diluted net income per share?",
+"doc": "vmware-inc_2019",
+"positive_page": 90,
+"hard_negative_page": 77,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8828,
+"query": "What was the difference in the Weighted-Average Useful Lives between Trademarks and tradenames and Other intangible assets?",
+"doc": "vmware-inc_2019",
+"positive_page": 86,
+"hard_negative_page": 89,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8855,
+"query": "What was the percentage change in the balance at the end of the year between 2019 and 2020?",
+"doc": "vmware-inc_2019",
+"positive_page": 89,
+"hard_negative_page": 120,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8910,
+"query": "What was the amount of exercisable outstanding options?",
+"doc": "vmware-inc_2019",
+"positive_page": 108,
+"hard_negative_page": 107,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8813,
+"query": "What did total lease liabilities as of 2020 exclude?",
+"doc": "vmware-inc_2019",
+"positive_page": 97,
+"hard_negative_page": 96,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8912,
+"query": "What was the difference between outstanding options that were exercisable and vested and expected to vest?",
+"doc": "vmware-inc_2019",
+"positive_page": 108,
+"hard_negative_page": 107,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8880,
+"query": "What was the percentage change in weighted-average price per share between 2019 and 2020?",
+"doc": "vmware-inc_2019",
+"positive_page": 104,
+"hard_negative_page": 106,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8929,
+"query": "How many years did current foreign income tax provision exceed $200 million?",
+"doc": "vmware-inc_2019",
+"positive_page": 98,
+"hard_negative_page": 32,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8886,
+"query": "What was the change in employee stock options between 2018 and 2019?",
+"doc": "vmware-inc_2019",
+"positive_page": 91,
+"hard_negative_page": 109,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8921,
+"query": "What was the total unrecognized compensation cost for stock options and restricted stock as of 2020?",
+"doc": "vmware-inc_2019",
+"positive_page": 109,
+"hard_negative_page": 103,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8991,
+"query": "What was the amount of construction in progress in 2020?",
+"doc": "vmware-inc_2019",
+"positive_page": 95,
+"hard_negative_page": 90,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8955,
+"query": "Which years does the table provide information for the changes in the carrying amount of definite-lived intangible assets?",
+"doc": "vmware-inc_2019",
+"positive_page": 88,
+"hard_negative_page": 89,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8982,
+"query": "What was the percentage change in the Collaborative technology project receipts revenue between 2019 and 2020?",
+"doc": "vmware-inc_2019",
+"positive_page": 81,
+"hard_negative_page": 49,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8937,
+"query": "Which years does the table provide information for a reconciliation of the beginning and ending amount of gross unrecognized tax benefits, excluding interest and penalties associated with unrecognized tax benefits?",
+"doc": "vmware-inc_2019",
+"positive_page": 102,
+"hard_negative_page": 55,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 8852,
+"query": "What was the balance at the end of the year in 2020?",
+"doc": "vmware-inc_2019",
+"positive_page": 89,
+"hard_negative_page": 90,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 10892,
+"query": "Why is it possible that changes in the values of investment securities will occur?",
+"doc": "zayo-group-holdings_2019",
+"positive_page": 127,
+"hard_negative_page": 92,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 10895,
+"query": "What was the company's target for the allocation of fixed income at June 30, 2019?",
+"doc": "zayo-group-holdings_2019",
+"positive_page": 128,
+"hard_negative_page": 116,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 10916,
+"query": "Which reportable segment had the highest amount in 2024?",
+"doc": "zayo-group-holdings_2019",
+"positive_page": 132,
+"hard_negative_page": 54,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 10887,
+"query": "How much was the amortization of intangible assets for the year ended June 30, 2019?",
+"doc": "zayo-group-holdings_2019",
+"positive_page": 108,
+"hard_negative_page": 94,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 10904,
+"query": "Which of the years saw a total stock-based compensation expense of more than 100 million?",
+"doc": "zayo-group-holdings_2019",
+"positive_page": 118,
+"hard_negative_page": 60,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 10909,
+"query": "Which years is the company no longer subject to income tax examinations by tax authorities in major tax jurisdictions?",
+"doc": "zayo-group-holdings_2019",
+"positive_page": 116,
+"hard_negative_page": 114,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 10903,
+"query": "How many of CII's common units were awarded as profit interests to employees, directors and affiliates of the company?",
+"doc": "zayo-group-holdings_2019",
+"positive_page": 118,
+"hard_negative_page": 37,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 10913,
+"query": "What do remaining performance obligations associated with the Company\u2019s contracts reflect?",
+"doc": "zayo-group-holdings_2019",
+"positive_page": 132,
+"hard_negative_page": 133,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 10896,
+"query": "Which pension plan assets had the highest allocation at June 30, 2019?",
+"doc": "zayo-group-holdings_2019",
+"positive_page": 127,
+"hard_negative_page": 124,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 10911,
+"query": "What is the average beginning balance for the years 2018 to 2019?",
+"doc": "zayo-group-holdings_2019",
+"positive_page": 116,
+"hard_negative_page": 88,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 10907,
+"query": "Where does the company file income tax returns?",
+"doc": "zayo-group-holdings_2019",
+"positive_page": 116,
+"hard_negative_page": 62,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 10912,
+"query": "Which years had additions for current year tax positions of more than 1.1 million?",
+"doc": "zayo-group-holdings_2019",
+"positive_page": 116,
+"hard_negative_page": 114,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 10901,
+"query": "What is the change in the allocation of equities from 2018 to 2019?",
+"doc": "zayo-group-holdings_2019",
+"positive_page": 128,
+"hard_negative_page": 85,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 10902,
+"query": "When did the CII common units become fully vested?",
+"doc": "zayo-group-holdings_2019",
+"positive_page": 118,
+"hard_negative_page": 52,
+"ambiguous_text": false
+},
+{
+"source": "TAT-DQA",
+"query_id": 10910,
+"query": "What is the % change in the balance at end of year from 2018 to 2019?",
+"doc": "zayo-group-holdings_2019",
+"positive_page": 116,
+"hard_negative_page": 88,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 441,
+"query": "Who sells the article?",
+"doc": "010714dbb4a8820b9448524b9fcb9942",
+"positive_page": 0,
+"hard_negative_page": 4,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 438,
+"query": "What is the serial no?",
+"doc": "010714dbb4a8820b9448524b9fcb9942",
+"positive_page": 0,
+"hard_negative_page": 8,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 440,
+"query": "Who is Robert L. Larew?",
+"doc": "010714dbb4a8820b9448524b9fcb9942",
+"positive_page": 1,
+"hard_negative_page": 4,
+"ambiguous_text": true
+},
+{
+"source": "DUDE",
+"query_id": 2273,
+"query": "The No.42 diagram represents what item?",
+"doc": "02a07ea772532fcfbe103b7ca0cd2fae",
+"positive_page": 8,
+"hard_negative_page": 5,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2272,
+"query": "WHO IS THE BOOK ISSUED BY AUTHOR?",
+"doc": "02a07ea772532fcfbe103b7ca0cd2fae",
+"positive_page": 0,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2271,
+"query": "What is the city mentioned?",
+"doc": "02a07ea772532fcfbe103b7ca0cd2fae",
+"positive_page": 0,
+"hard_negative_page": 2,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1152,
+"query": "Which archaeological features manifest or linear?",
+"doc": "0fec7f8cd3601f3c04ad6ede6e6f5fe9",
+"positive_page": 6,
+"hard_negative_page": 9,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1151,
+"query": "what are the dates for the liss iv sensor in table 1",
+"doc": "0fec7f8cd3601f3c04ad6ede6e6f5fe9",
+"positive_page": 8,
+"hard_negative_page": 7,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1153,
+"query": "How many identified true rings?",
+"doc": "0fec7f8cd3601f3c04ad6ede6e6f5fe9",
+"positive_page": 19,
+"hard_negative_page": 18,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 300,
+"query": "What state is this a document for?",
+"doc": "12d9c538f0f621f025df388e62f6377b",
+"positive_page": 0,
+"hard_negative_page": 1,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 302,
+"query": "What are the listed behavior patterns of section 3.2?",
+"doc": "12d9c538f0f621f025df388e62f6377b",
+"positive_page": 8,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 303,
+"query": "what is the ccity mentioned in the logo",
+"doc": "12d9c538f0f621f025df388e62f6377b",
+"positive_page": 0,
+"hard_negative_page": 6,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2061,
+"query": "What is the crowding percentage for Weatherstone ES School?",
+"doc": "13bd19957a69a4bec9bab06aba1aad6e",
+"positive_page": 7,
+"hard_negative_page": 5,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2060,
+"query": "Which highschool is mentioned on page 3?",
+"doc": "13bd19957a69a4bec9bab06aba1aad6e",
+"positive_page": 2,
+"hard_negative_page": 7,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2058,
+"query": "What is Vance ES's % Crowding w/Trailers?",
+"doc": "13bd19957a69a4bec9bab06aba1aad6e",
+"positive_page": 3,
+"hard_negative_page": 5,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 790,
+"query": "Who got the award in Delhi?",
+"doc": "1764477fa6cee1a589a0bf932e97407a",
+"positive_page": 2,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 793,
+"query": "Who is the superintendent of police for Haryana?",
+"doc": "1764477fa6cee1a589a0bf932e97407a",
+"positive_page": 3,
+"hard_negative_page": 9,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 789,
+"query": "Who is awardee in the ministry of home affairs?",
+"doc": "1764477fa6cee1a589a0bf932e97407a",
+"positive_page": 0,
+"hard_negative_page": 5,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1171,
+"query": "How many steps is noted in the roadmap to reopen ontario?",
+"doc": "17e915fea515b907f60a8783c20164f0",
+"positive_page": 0,
+"hard_negative_page": 1,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1168,
+"query": "What date is mentioned on page one?",
+"doc": "17e915fea515b907f60a8783c20164f0",
+"positive_page": 0,
+"hard_negative_page": 1,
+"ambiguous_text": true
+},
+{
+"source": "DUDE",
+"query_id": 1170,
+"query": "Which step will permit the resumption of indoor service with large numbers of people?",
+"doc": "17e915fea515b907f60a8783c20164f0",
+"positive_page": 1,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1121,
+"query": "Who is the Director of National Measurement Laboratory?",
+"doc": "1c54a704f3317253571421637ce7178e",
+"positive_page": 4,
+"hard_negative_page": 2,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1120,
+"query": "When was the National Bureau of standards established?",
+"doc": "1c54a704f3317253571421637ce7178e",
+"positive_page": 10,
+"hard_negative_page": 1,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1119,
+"query": "what are the names of the editors?",
+"doc": "1c54a704f3317253571421637ce7178e",
+"positive_page": 2,
+"hard_negative_page": 5,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1296,
+"query": "which agenda is in the given document",
+"doc": "1d32be69f1f0a7697774c2c6729da2da",
+"positive_page": 0,
+"hard_negative_page": 7,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1295,
+"query": "How many jobs have been created?",
+"doc": "1d32be69f1f0a7697774c2c6729da2da",
+"positive_page": 1,
+"hard_negative_page": 2,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1297,
+"query": "How much tariffs were imposed on Chinese goods?",
+"doc": "1d32be69f1f0a7697774c2c6729da2da",
+"positive_page": 5,
+"hard_negative_page": 6,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1374,
+"query": "WHAT IS EXTENSION OF MILESTONE DATES?",
+"doc": "1f0145eb10e72924fea3a30dfd740210",
+"positive_page": 7,
+"hard_negative_page": 5,
+"ambiguous_text": true
+},
+{
+"source": "DUDE",
+"query_id": 1373,
+"query": "WHAT IS EXTENSION OF MILESTONE DATES?",
+"doc": "1f0145eb10e72924fea3a30dfd740210",
+"positive_page": 4,
+"hard_negative_page": 5,
+"ambiguous_text": true
+},
+{
+"source": "DUDE",
+"query_id": 1375,
+"query": "Which month the term sheet is made and entered to the DC UNITED SOCCER STADIUM PROJECT?",
+"doc": "1f0145eb10e72924fea3a30dfd740210",
+"positive_page": 0,
+"hard_negative_page": 14,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2633,
+"query": "Report is related to the personal report of whom?",
+"doc": "1f24fcf1bdfad39c4213e71a3ade116e",
+"positive_page": 5,
+"hard_negative_page": 1,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2636,
+"query": "What is the Spatial Ability score in this report?",
+"doc": "1f24fcf1bdfad39c4213e71a3ade116e",
+"positive_page": 4,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2635,
+"query": "What is the upper line of selection report?",
+"doc": "1f24fcf1bdfad39c4213e71a3ade116e",
+"positive_page": 5,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1774,
+"query": "What is Erica Spencer's hourly rate?",
+"doc": "21d3e09fbb84297286083f09c9c1afe5",
+"positive_page": 1,
+"hard_negative_page": 6,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1776,
+"query": "What is the total amount due in page number 3?",
+"doc": "21d3e09fbb84297286083f09c9c1afe5",
+"positive_page": 2,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1772,
+"query": "What is the date under STATEMENT ?",
+"doc": "21d3e09fbb84297286083f09c9c1afe5",
+"positive_page": 0,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 996,
+"query": "What phone number is listed on page one?",
+"doc": "26761703f700db80e91f2aae2c5ba68e",
+"positive_page": 0,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 995,
+"query": "who are the primary care physician mentioned in the document of first page?",
+"doc": "26761703f700db80e91f2aae2c5ba68e",
+"positive_page": 0,
+"hard_negative_page": 7,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 997,
+"query": "Does this have anything written by hand in it?",
+"doc": "26761703f700db80e91f2aae2c5ba68e",
+"positive_page": 0,
+"hard_negative_page": 1,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2591,
+"query": "What is the date stamp on the first page?",
+"doc": "291bc6294ee7b68ceb157368850ae256",
+"positive_page": 0,
+"hard_negative_page": 1,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2592,
+"query": "According to page 13, what is the ambient temperature where the samples was holding?",
+"doc": "291bc6294ee7b68ceb157368850ae256",
+"positive_page": 12,
+"hard_negative_page": 11,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2593,
+"query": "What is the Biphenyl brak-bulk on arrival?",
+"doc": "291bc6294ee7b68ceb157368850ae256",
+"positive_page": 11,
+"hard_negative_page": 16,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2431,
+"query": "What is the role of the Heart Coordinator?",
+"doc": "29b3d387dd65ca69fcde55495018439e",
+"positive_page": 5,
+"hard_negative_page": 15,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2430,
+"query": "What is the word the is type in red font?",
+"doc": "29b3d387dd65ca69fcde55495018439e",
+"positive_page": 0,
+"hard_negative_page": 9,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2432,
+"query": "Who are the Community partners?",
+"doc": "29b3d387dd65ca69fcde55495018439e",
+"positive_page": 5,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2041,
+"query": "How many regional offices of Indian Standard Institution are there?b",
+"doc": "2a0ff010c1f1225675d93febbfeaee80",
+"positive_page": 14,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2042,
+"query": "Who is the convener?",
+"doc": "2a0ff010c1f1225675d93febbfeaee80",
+"positive_page": 5,
+"hard_negative_page": 4,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2040,
+"query": "What is the postal code noted for New Delhi?",
+"doc": "2a0ff010c1f1225675d93febbfeaee80",
+"positive_page": 3,
+"hard_negative_page": 4,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1569,
+"query": "WHAT IS USN?",
+"doc": "2c2dac658e7bc1662e5c02a7e03d5664",
+"positive_page": 1,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1567,
+"query": "Inwhich years the nas dental department steping into?",
+"doc": "2c2dac658e7bc1662e5c02a7e03d5664",
+"positive_page": 0,
+"hard_negative_page": 1,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1565,
+"query": "WHAT IS CHAPLAIN'S CORNER NAME?",
+"doc": "2c2dac658e7bc1662e5c02a7e03d5664",
+"positive_page": 10,
+"hard_negative_page": 4,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 318,
+"query": "What is the telephone number of the central regional office?",
+"doc": "2d4eed4691f3adf5f565cdba81fb0429",
+"positive_page": 9,
+"hard_negative_page": 8,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 319,
+"query": "WHAT IS FIRST RIVISION?",
+"doc": "2d4eed4691f3adf5f565cdba81fb0429",
+"positive_page": 5,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 321,
+"query": "What is the text in front of subsection 4.3?",
+"doc": "2d4eed4691f3adf5f565cdba81fb0429",
+"positive_page": 6,
+"hard_negative_page": 5,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2129,
+"query": "WHAT IS THE NUMBER MENTIONED IN THE PLACE JUMP TINE LOWER BRACKET?",
+"doc": "2fa10a3586663bd64632c44a7113c166",
+"positive_page": 8,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2127,
+"query": "What are the part number is given in the page number 11?",
+"doc": "2fa10a3586663bd64632c44a7113c166",
+"positive_page": 10,
+"hard_negative_page": 9,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2125,
+"query": "What is the Part number of Share Bolt?",
+"doc": "2fa10a3586663bd64632c44a7113c166",
+"positive_page": 8,
+"hard_negative_page": 7,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2490,
+"query": "what is percentage of nc central ?",
+"doc": "3125beadee09c1e7a0b9b1e3930dc85c",
+"positive_page": 9,
+"hard_negative_page": 8,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2493,
+"query": "WHAT IS THE BOOK INSTRUCTIONS?",
+"doc": "3125beadee09c1e7a0b9b1e3930dc85c",
+"positive_page": 0,
+"hard_negative_page": 13,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2491,
+"query": "HOW MANY BLACK STUDENTS IN A GRADUATION RATE COHORT?",
+"doc": "3125beadee09c1e7a0b9b1e3930dc85c",
+"positive_page": 6,
+"hard_negative_page": 5,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2030,
+"query": "List the usage of Movable grain Bin-No.2062?",
+"doc": "3218bc5674829c73bcea75bf351bcda4",
+"positive_page": 16,
+"hard_negative_page": 9,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2029,
+"query": "How many Structures are in Page 13?",
+"doc": "3218bc5674829c73bcea75bf351bcda4",
+"positive_page": 12,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2028,
+"query": "How many chicks can be un MOVABLE BROODER HOUSE-NO.1994 ?",
+"doc": "3218bc5674829c73bcea75bf351bcda4",
+"positive_page": 5,
+"hard_negative_page": 6,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1559,
+"query": "Section 26, what is The Labor Management Relations Act commonly known as?",
+"doc": "3276a5b991c49cf5f9a4af0f7d6fce67",
+"positive_page": 6,
+"hard_negative_page": 7,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1558,
+"query": "Which officer verify and signed the complaint?",
+"doc": "3276a5b991c49cf5f9a4af0f7d6fce67",
+"positive_page": 15,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1560,
+"query": "what is the CA, Bar no of the report?",
+"doc": "3276a5b991c49cf5f9a4af0f7d6fce67",
+"positive_page": 14,
+"hard_negative_page": 12,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1471,
+"query": "When was approved this bill?",
+"doc": "35765acffe214391b3b9bed4001c5933",
+"positive_page": 0,
+"hard_negative_page": 6,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1473,
+"query": "For which senators were the documents written?",
+"doc": "35765acffe214391b3b9bed4001c5933",
+"positive_page": 0,
+"hard_negative_page": 2,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1472,
+"query": "WHAT IS THE DEFINITION OF THE BOND?",
+"doc": "35765acffe214391b3b9bed4001c5933",
+"positive_page": 1,
+"hard_negative_page": 11,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 289,
+"query": "Which pages contains charts?",
+"doc": "357a4e79427841e3157e31aa6d51af4b",
+"positive_page": 2,
+"hard_negative_page": 10,
+"ambiguous_text": true
+},
+{
+"source": "DUDE",
+"query_id": 293,
+"query": "Which pages contains charts?",
+"doc": "357a4e79427841e3157e31aa6d51af4b",
+"positive_page": 7,
+"hard_negative_page": 10,
+"ambiguous_text": true
+},
+{
+"source": "DUDE",
+"query_id": 294,
+"query": "Which entity issued the document?",
+"doc": "357a4e79427841e3157e31aa6d51af4b",
+"positive_page": 0,
+"hard_negative_page": 1,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 37,
+"query": "Who are all the authors contributed to prepare this chartbook ?",
+"doc": "362ac3e311eb5df97cc65b3672dcff2b",
+"positive_page": 3,
+"hard_negative_page": 2,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 39,
+"query": "when did this document published?",
+"doc": "362ac3e311eb5df97cc65b3672dcff2b",
+"positive_page": 2,
+"hard_negative_page": 1,
+"ambiguous_text": true
+},
+{
+"source": "DUDE",
+"query_id": 38,
+"query": "What is the publication number?",
+"doc": "362ac3e311eb5df97cc65b3672dcff2b",
+"positive_page": 2,
+"hard_negative_page": 1,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1777,
+"query": "how much was appropriated to assist ukaine in the security sector?",
+"doc": "36ea5f4949781770f7e87d012d90f8a1",
+"positive_page": 5,
+"hard_negative_page": 9,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1778,
+"query": "Since what year have National Guard units from California, Oklahoma, New York, Tennessee and Wisconsin trained shoulder-to-shoulder with Ukrainian counterparts?",
+"doc": "36ea5f4949781770f7e87d012d90f8a1",
+"positive_page": 5,
+"hard_negative_page": 11,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1779,
+"query": "Which name appears at the top of page 1",
+"doc": "36ea5f4949781770f7e87d012d90f8a1",
+"positive_page": 0,
+"hard_negative_page": 10,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 927,
+"query": "Are there any ocean photos included in this?",
+"doc": "37d4cdc7012859eae2bf21cc70b759ab",
+"positive_page": 19,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 929,
+"query": "What still remains an anigma?",
+"doc": "37d4cdc7012859eae2bf21cc70b759ab",
+"positive_page": 0,
+"hard_negative_page": 9,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 930,
+"query": "What date is mentioned on page two?",
+"doc": "37d4cdc7012859eae2bf21cc70b759ab",
+"positive_page": 1,
+"hard_negative_page": 2,
+"ambiguous_text": true
+},
+{
+"source": "DUDE",
+"query_id": 1549,
+"query": "Who is the President of the International Bottled Water Association?",
+"doc": "3fdce651926727d53621c2abaf22ef59",
+"positive_page": 5,
+"hard_negative_page": 2,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1550,
+"query": "Which House committee held the hearing that is documented here?",
+"doc": "3fdce651926727d53621c2abaf22ef59",
+"positive_page": 0,
+"hard_negative_page": 19,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1548,
+"query": "what are the ingredients in nyc water?",
+"doc": "3fdce651926727d53621c2abaf22ef59",
+"positive_page": 15,
+"hard_negative_page": 16,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2693,
+"query": "What is the dollar limit for house members to accept gifts?",
+"doc": "4644e76a8de59bbf5e0279755009cf2d",
+"positive_page": 10,
+"hard_negative_page": 6,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2694,
+"query": "What time are you expected to arrive in Sarajevo on Sunday 05/29/2016?",
+"doc": "4644e76a8de59bbf5e0279755009cf2d",
+"positive_page": 13,
+"hard_negative_page": 16,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2692,
+"query": "What is the Total Transportation Expenses per Participant?",
+"doc": "4644e76a8de59bbf5e0279755009cf2d",
+"positive_page": 1,
+"hard_negative_page": 7,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2520,
+"query": "What are the last 5 listed goods that the UN prohibits their exportation to North Korea?",
+"doc": "48afb957c653f5012faf4a5ed5a3c110",
+"positive_page": 6,
+"hard_negative_page": 5,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2518,
+"query": "What is the IMO of Kang Dong?",
+"doc": "48afb957c653f5012faf4a5ed5a3c110",
+"positive_page": 9,
+"hard_negative_page": 1,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2519,
+"query": "What is the IMO for the ship named YU SON?",
+"doc": "48afb957c653f5012faf4a5ed5a3c110",
+"positive_page": 9,
+"hard_negative_page": 4,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2095,
+"query": "what are the author name mentioned in page 5?",
+"doc": "4c31edb7833f696213065ed17391586d",
+"positive_page": 4,
+"hard_negative_page": 9,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2094,
+"query": "In which year was this report published?",
+"doc": "4c31edb7833f696213065ed17391586d",
+"positive_page": 0,
+"hard_negative_page": 8,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2093,
+"query": "Who issued this document?",
+"doc": "4c31edb7833f696213065ed17391586d",
+"positive_page": 3,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 896,
+"query": "Who is the Plaintiff in this case?",
+"doc": "55a3a9bec9afd3cec0153012b5707c48",
+"positive_page": 0,
+"hard_negative_page": 5,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 897,
+"query": "To where it was transferred the appeal?",
+"doc": "55a3a9bec9afd3cec0153012b5707c48",
+"positive_page": 0,
+"hard_negative_page": 5,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 898,
+"query": "What date was this supreme court case filed",
+"doc": "55a3a9bec9afd3cec0153012b5707c48",
+"positive_page": 0,
+"hard_negative_page": 4,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 528,
+"query": "What is the City Register File No(CRFN)?",
+"doc": "560fc5001431a515099234f1447dc77f",
+"positive_page": 0,
+"hard_negative_page": 1,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 525,
+"query": "what can the mortgagor not change without giving the mortgagee prompt written notice thereof",
+"doc": "560fc5001431a515099234f1447dc77f",
+"positive_page": 12,
+"hard_negative_page": 19,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 526,
+"query": "What is the title of Article V?",
+"doc": "560fc5001431a515099234f1447dc77f",
+"positive_page": 10,
+"hard_negative_page": 13,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 285,
+"query": "Who are the 2 counsel members?",
+"doc": "59609223e55e36ab41e52b463331e1d9",
+"positive_page": 2,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 283,
+"query": "Is Norman Conley a Plaintiff or Defendants in the court matter?",
+"doc": "59609223e55e36ab41e52b463331e1d9",
+"positive_page": 0,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 284,
+"query": "What diseases affects plaintiff?",
+"doc": "59609223e55e36ab41e52b463331e1d9",
+"positive_page": 11,
+"hard_negative_page": 13,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1537,
+"query": "WHAT IS CRI NUMBER?",
+"doc": "5a08d3ab7d86dc9554cb6ded89477cbd",
+"positive_page": 0,
+"hard_negative_page": 15,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1536,
+"query": "What was happening on Reo Moana on 3 June 2017?",
+"doc": "5a08d3ab7d86dc9554cb6ded89477cbd",
+"positive_page": 1,
+"hard_negative_page": 12,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1538,
+"query": "What 2 dates are cited in the introduction to the document?",
+"doc": "5a08d3ab7d86dc9554cb6ded89477cbd",
+"positive_page": 0,
+"hard_negative_page": 7,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 308,
+"query": "What school district is this for?",
+"doc": "5add53daa3cc534bafc80909016bd608",
+"positive_page": 0,
+"hard_negative_page": 1,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 307,
+"query": "what is the name in this logo?",
+"doc": "5add53daa3cc534bafc80909016bd608",
+"positive_page": 0,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 305,
+"query": "What are the 2022 Student Achievement Goals?",
+"doc": "5add53daa3cc534bafc80909016bd608",
+"positive_page": 5,
+"hard_negative_page": 10,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 679,
+"query": "Which pages having images in this document?",
+"doc": "5da3c4a6c33796300c4f43469a961379",
+"positive_page": 0,
+"hard_negative_page": 16,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 678,
+"query": "What name is mentioned on page one?",
+"doc": "5da3c4a6c33796300c4f43469a961379",
+"positive_page": 0,
+"hard_negative_page": 17,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 677,
+"query": "Where did the farmers of Bantayan Island went to farm their fields through boats?",
+"doc": "5da3c4a6c33796300c4f43469a961379",
+"positive_page": 13,
+"hard_negative_page": 15,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 731,
+"query": "What are the information conveyed on the documents?",
+"doc": "5e69b7477d5cc4c1ac221738ee5199d5",
+"positive_page": 0,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 732,
+"query": "What was th reporting period?",
+"doc": "5e69b7477d5cc4c1ac221738ee5199d5",
+"positive_page": 0,
+"hard_negative_page": 6,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 730,
+"query": "What was the wood,Tommy Dale case ?",
+"doc": "5e69b7477d5cc4c1ac221738ee5199d5",
+"positive_page": 0,
+"hard_negative_page": 2,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 463,
+"query": "In the image with the pilot and 2 small people, what are the 2 people saying?",
+"doc": "5ee79d256cba41169335e492a937e93e",
+"positive_page": 13,
+"hard_negative_page": 10,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 464,
+"query": "In the flight engineer's panel's list what is the 32nd item?",
+"doc": "5ee79d256cba41169335e492a937e93e",
+"positive_page": 17,
+"hard_negative_page": 12,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 462,
+"query": "Who is the Lieutenant General of United States Army ?",
+"doc": "5ee79d256cba41169335e492a937e93e",
+"positive_page": 6,
+"hard_negative_page": 7,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2535,
+"query": "What US state is mentioned at the bottom of page one?",
+"doc": "612cf14b57f5eea9e485f071f4a69fca",
+"positive_page": 0,
+"hard_negative_page": 4,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2536,
+"query": "WHAT IS THE PART NO FOR THRUST COLLAR?",
+"doc": "612cf14b57f5eea9e485f071f4a69fca",
+"positive_page": 8,
+"hard_negative_page": 6,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2537,
+"query": "what is the name of the title?",
+"doc": "612cf14b57f5eea9e485f071f4a69fca",
+"positive_page": 0,
+"hard_negative_page": 2,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 540,
+"query": "When were the proceedings of the first plenary session published?",
+"doc": "62f943c645e40a3204ceb5bf8b243299",
+"positive_page": 1,
+"hard_negative_page": 7,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 543,
+"query": "What year and month is mentioned in the footer on page seventeen?",
+"doc": "62f943c645e40a3204ceb5bf8b243299",
+"positive_page": 18,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 539,
+"query": "What type of inoculation is the doctor administering to the young girl in the picture?",
+"doc": "62f943c645e40a3204ceb5bf8b243299",
+"positive_page": 4,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2204,
+"query": "What is funding highlight year?",
+"doc": "6409bcd634bc279f60d7d907a3b243af",
+"positive_page": 0,
+"hard_negative_page": 9,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2205,
+"query": "when did this document published?",
+"doc": "6409bcd634bc279f60d7d907a3b243af",
+"positive_page": 0,
+"hard_negative_page": 11,
+"ambiguous_text": true
+},
+{
+"source": "DUDE",
+"query_id": 2207,
+"query": "How much is the Department of Justice's budget for Bureau of Prison's Drug treament?",
+"doc": "6409bcd634bc279f60d7d907a3b243af",
+"positive_page": 14,
+"hard_negative_page": 8,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 579,
+"query": "What is the title under #19 and what is the amount?",
+"doc": "66302e5cfebd58683b75a382065fd158",
+"positive_page": 14,
+"hard_negative_page": 15,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 575,
+"query": "In which company did Randy acting as a present CEO?",
+"doc": "66302e5cfebd58683b75a382065fd158",
+"positive_page": 0,
+"hard_negative_page": 15,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 576,
+"query": "What is Randy Avent's email?",
+"doc": "66302e5cfebd58683b75a382065fd158",
+"positive_page": 0,
+"hard_negative_page": 17,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 970,
+"query": "What type of image is figure 2 and who is the person in Figure 4 A?",
+"doc": "6abf8535e72ca62c9eb4bc0381db6bdb",
+"positive_page": 2,
+"hard_negative_page": 8,
+"ambiguous_text": true
+},
+{
+"source": "DUDE",
+"query_id": 971,
+"query": "What type of image is figure 2 and who is the person in Figure 4 A?",
+"doc": "6abf8535e72ca62c9eb4bc0381db6bdb",
+"positive_page": 3,
+"hard_negative_page": 8,
+"ambiguous_text": true
+},
+{
+"source": "DUDE",
+"query_id": 968,
+"query": "What is the data received mentioned on page 1 of this document?",
+"doc": "6abf8535e72ca62c9eb4bc0381db6bdb",
+"positive_page": 0,
+"hard_negative_page": 16,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1647,
+"query": "HOW MANY MONTHS FOR REPORTING PROGRESS?",
+"doc": "6ba2430de83777d073f30a0ff154ef8c",
+"positive_page": 5,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1645,
+"query": "What Is The UDC number?",
+"doc": "6ba2430de83777d073f30a0ff154ef8c",
+"positive_page": 3,
+"hard_negative_page": 6,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1646,
+"query": "What right is mentioned there?",
+"doc": "6ba2430de83777d073f30a0ff154ef8c",
+"positive_page": 0,
+"hard_negative_page": 2,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1044,
+"query": "What is the name of the person who signs the document on page nine?",
+"doc": "6e3b0a60bd0cc65f1c47f4267a0c7866",
+"positive_page": 8,
+"hard_negative_page": 1,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1043,
+"query": "Who is the president of Circle International Co.?",
+"doc": "6e3b0a60bd0cc65f1c47f4267a0c7866",
+"positive_page": 12,
+"hard_negative_page": 2,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1045,
+"query": "WHat is the Unit price for GAME TENPIN?",
+"doc": "6e3b0a60bd0cc65f1c47f4267a0c7866",
+"positive_page": 15,
+"hard_negative_page": 19,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2416,
+"query": "Which of the pages can the conclusion and recommendation for further research be found?",
+"doc": "6f33552e1573e30fcf6a7523c239e197",
+"positive_page": 14,
+"hard_negative_page": 9,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2417,
+"query": "What is the name of the attachment 1?",
+"doc": "6f33552e1573e30fcf6a7523c239e197",
+"positive_page": 0,
+"hard_negative_page": 8,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2419,
+"query": "Write the chief psychology Service?",
+"doc": "6f33552e1573e30fcf6a7523c239e197",
+"positive_page": 15,
+"hard_negative_page": 8,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 878,
+"query": "WHAT IS THE CONTENTS OF THE PAGE?",
+"doc": "745e2c9e0797d52999e99432f1b97d82",
+"positive_page": 0,
+"hard_negative_page": 1,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 880,
+"query": "To date, how many doses of the Pfizer BioNTech vaccine has Wales received?",
+"doc": "745e2c9e0797d52999e99432f1b97d82",
+"positive_page": 6,
+"hard_negative_page": 4,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 877,
+"query": "How many people in wales will get the vaccines in the first statge of roll",
+"doc": "745e2c9e0797d52999e99432f1b97d82",
+"positive_page": 2,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1343,
+"query": "What are the sections listed under Collaborative Research Branch?",
+"doc": "77b4f00537b61da4ad57af98fa8bf962",
+"positive_page": 7,
+"hard_negative_page": 11,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1340,
+"query": "what is the book name",
+"doc": "77b4f00537b61da4ad57af98fa8bf962",
+"positive_page": 0,
+"hard_negative_page": 9,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1339,
+"query": "What is the SVLP value for 1965 fiscal year?",
+"doc": "77b4f00537b61da4ad57af98fa8bf962",
+"positive_page": 6,
+"hard_negative_page": 2,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1530,
+"query": "This memorandum for Deputy Chief was via?",
+"doc": "7a16314c949d01b4b9c50ba619a692fd",
+"positive_page": 4,
+"hard_negative_page": 1,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1527,
+"query": "who is the director?",
+"doc": "7a16314c949d01b4b9c50ba619a692fd",
+"positive_page": 2,
+"hard_negative_page": 7,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1528,
+"query": "What is the subject of the letter on page 8?",
+"doc": "7a16314c949d01b4b9c50ba619a692fd",
+"positive_page": 7,
+"hard_negative_page": 14,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 915,
+"query": "Which Pages Contain Pie Charts?",
+"doc": "7eea7e4a3991c5e38b9c901d789789d5",
+"positive_page": 6,
+"hard_negative_page": 0,
+"ambiguous_text": true
+},
+{
+"source": "DUDE",
+"query_id": 914,
+"query": "Which Pages Contain Pie Charts?",
+"doc": "7eea7e4a3991c5e38b9c901d789789d5",
+"positive_page": 5,
+"hard_negative_page": 0,
+"ambiguous_text": true
+},
+{
+"source": "DUDE",
+"query_id": 912,
+"query": "HOW MANY YEARS OFGENERATION RETIREMENTS?",
+"doc": "7eea7e4a3991c5e38b9c901d789789d5",
+"positive_page": 8,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1891,
+"query": "WHAT IS THE VISION OF THIS DOCUMENT?",
+"doc": "88e225a5f2d0f8393fcbe427ffd1fd51",
+"positive_page": 5,
+"hard_negative_page": 2,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1892,
+"query": "WHAT IS THE FULL FORM FOR PPTAC?",
+"doc": "88e225a5f2d0f8393fcbe427ffd1fd51",
+"positive_page": 4,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1893,
+"query": "what are the types of Training comes under certified pesticide applicator?",
+"doc": "88e225a5f2d0f8393fcbe427ffd1fd51",
+"positive_page": 9,
+"hard_negative_page": 7,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 509,
+"query": "What is the full date handwritten on page 6?",
+"doc": "8ad2922bd0abd5183b457ad56f95a204",
+"positive_page": 5,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 508,
+"query": "What date is mentioned on page two?",
+"doc": "8ad2922bd0abd5183b457ad56f95a204",
+"positive_page": 1,
+"hard_negative_page": 2,
+"ambiguous_text": true
+},
+{
+"source": "DUDE",
+"query_id": 507,
+"query": "What government do these documents belong to?",
+"doc": "8ad2922bd0abd5183b457ad56f95a204",
+"positive_page": 9,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2240,
+"query": "HOW MANY WOMENS DURING LIFE TIME",
+"doc": "8d800755f510e7b2de69fd3be51ab1af",
+"positive_page": 7,
+"hard_negative_page": 13,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2238,
+"query": "Which word is used to attract attention mentioned in the FOREWORD?",
+"doc": "8d800755f510e7b2de69fd3be51ab1af",
+"positive_page": 0,
+"hard_negative_page": 1,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2239,
+"query": "What is the publication?",
+"doc": "8d800755f510e7b2de69fd3be51ab1af",
+"positive_page": 0,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 124,
+"query": "WHAT IS THE EPS CODE FOR CITY OF HOUSTON (EAST)?",
+"doc": "8dfc21ec151fb9d3578fc32d5c4e5df9",
+"positive_page": 7,
+"hard_negative_page": 9,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 125,
+"query": "WHAT ARE THE IMPROVEMENTS?",
+"doc": "8dfc21ec151fb9d3578fc32d5c4e5df9",
+"positive_page": 10,
+"hard_negative_page": 11,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 126,
+"query": "Which Metropolitan areas are in the Southwestern Region?",
+"doc": "8dfc21ec151fb9d3578fc32d5c4e5df9",
+"positive_page": 7,
+"hard_negative_page": 8,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1625,
+"query": "What are the content under the installing the software?",
+"doc": "8ed811f35366d82db58e4d34b5fca5af",
+"positive_page": 1,
+"hard_negative_page": 4,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1624,
+"query": "If you are connecting to multiple 5Ms, you will need to buy 1 or more which socket strip extensions that can plug into a single wall socket?",
+"doc": "8ed811f35366d82db58e4d34b5fca5af",
+"positive_page": 12,
+"hard_negative_page": 13,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1622,
+"query": "can we use any third party tube?",
+"doc": "8ed811f35366d82db58e4d34b5fca5af",
+"positive_page": 10,
+"hard_negative_page": 19,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1492,
+"query": "what is the name mentioned by any seal ?",
+"doc": "92e6f39a5879ed34a43417498e72ad27",
+"positive_page": 2,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1491,
+"query": "Which ICS number mentioned on page four?",
+"doc": "92e6f39a5879ed34a43417498e72ad27",
+"positive_page": 3,
+"hard_negative_page": 7,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1490,
+"query": "What is Fig .2 ?",
+"doc": "92e6f39a5879ed34a43417498e72ad27",
+"positive_page": 13,
+"hard_negative_page": 14,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1206,
+"query": "What is the FEA SRM Service type for Instrumentation and testing?",
+"doc": "936c0e2c2e6c8e0c07c51bfaf7fd0a83",
+"positive_page": 6,
+"hard_negative_page": 13,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1205,
+"query": "What is the Agency name?",
+"doc": "936c0e2c2e6c8e0c07c51bfaf7fd0a83",
+"positive_page": 0,
+"hard_negative_page": 4,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1204,
+"query": "CUSTOMER RESULTS OF MEASUREMENT AREA AT WHICH YEAR?",
+"doc": "936c0e2c2e6c8e0c07c51bfaf7fd0a83",
+"positive_page": 1,
+"hard_negative_page": 2,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 561,
+"query": "WHAT IS THE RETUEN TO?",
+"doc": "9726e81842aac0e1ff4d02b8bcc23ae4",
+"positive_page": 0,
+"hard_negative_page": 15,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 563,
+"query": "What are the names of the borrowers who have signed on page 15?",
+"doc": "9726e81842aac0e1ff4d02b8bcc23ae4",
+"positive_page": 14,
+"hard_negative_page": 6,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 560,
+"query": "WHO IS THE CLERK OF THE CIRCUIT COURT-SAINT LUCIE COUNTY?",
+"doc": "9726e81842aac0e1ff4d02b8bcc23ae4",
+"positive_page": 0,
+"hard_negative_page": 2,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 35,
+"query": "What is the address of iTunes S.a.r.l.?",
+"doc": "a2ef3dbde89003fb50b69e4565bf165f",
+"positive_page": 5,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 33,
+"query": "What is the Object of the Enterprise given on the General Information page?",
+"doc": "a2ef3dbde89003fb50b69e4565bf165f",
+"positive_page": 5,
+"hard_negative_page": 19,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 34,
+"query": "What is the carried forward amount?",
+"doc": "a2ef3dbde89003fb50b69e4565bf165f",
+"positive_page": 7,
+"hard_negative_page": 8,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 368,
+"query": "Who is Robert L. Larew?",
+"doc": "a64bddd67eb33bbe066b0a5f21b2c735",
+"positive_page": 1,
+"hard_negative_page": 2,
+"ambiguous_text": true
+},
+{
+"source": "DUDE",
+"query_id": 367,
+"query": "How does the Commodity Exchange Act address excessive speculation?",
+"doc": "a64bddd67eb33bbe066b0a5f21b2c735",
+"positive_page": 13,
+"hard_negative_page": 8,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 370,
+"query": "Who is the vice Chairman in the Committee On Agriculture?",
+"doc": "a64bddd67eb33bbe066b0a5f21b2c735",
+"positive_page": 1,
+"hard_negative_page": 4,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 106,
+"query": "What is the word in the center of the Seal Of County Clerk?",
+"doc": "a6a142f8e816ad3541944032e8678b03",
+"positive_page": 0,
+"hard_negative_page": 6,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 109,
+"query": "Who signed the document as the grantor of the mortgage?",
+"doc": "a6a142f8e816ad3541944032e8678b03",
+"positive_page": 11,
+"hard_negative_page": 5,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 105,
+"query": "which bank specified the document?",
+"doc": "a6a142f8e816ad3541944032e8678b03",
+"positive_page": 0,
+"hard_negative_page": 10,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1117,
+"query": "What is the purchase price of the property according to the document?",
+"doc": "a6a8fa32c2b85d8df72d01e175f0f8e4",
+"positive_page": 1,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1114,
+"query": "Which city mentioned on page nine?",
+"doc": "a6a8fa32c2b85d8df72d01e175f0f8e4",
+"positive_page": 8,
+"hard_negative_page": 10,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1113,
+"query": "On page 11, which entities are the buyer and seller?",
+"doc": "a6a8fa32c2b85d8df72d01e175f0f8e4",
+"positive_page": 10,
+"hard_negative_page": 8,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 637,
+"query": "the acreage is 25 % more extensive in which year",
+"doc": "aaca70edd6b1bb61b8b6b6563eedbea3",
+"positive_page": 6,
+"hard_negative_page": 8,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 636,
+"query": "Which year of Tobacco report?",
+"doc": "aaca70edd6b1bb61b8b6b6563eedbea3",
+"positive_page": 4,
+"hard_negative_page": 2,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 638,
+"query": "How many acres of cigar-leaf tobacco reported in Wisconsin in the year 1911?",
+"doc": "aaca70edd6b1bb61b8b6b6563eedbea3",
+"positive_page": 4,
+"hard_negative_page": 5,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 697,
+"query": "What year was the copyright?",
+"doc": "ad2083ed91f067ced1bc6cde37ddbbf8",
+"positive_page": 4,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 698,
+"query": "Which are the standard methods, adopted by the Indian Standards Institution, for determination of carbofuran residues in crops, soil and water?",
+"doc": "ad2083ed91f067ced1bc6cde37ddbbf8",
+"positive_page": 6,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 700,
+"query": "What is TLC's full form?",
+"doc": "ad2083ed91f067ced1bc6cde37ddbbf8",
+"positive_page": 7,
+"hard_negative_page": 12,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1741,
+"query": "As of July 1, 1976, How many elder persons eligible for benifits under the medicare HI program?",
+"doc": "af0506a1688717efdbacf6a32161eb8d",
+"positive_page": 10,
+"hard_negative_page": 8,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1740,
+"query": "Who are the contributors for the document?",
+"doc": "af0506a1688717efdbacf6a32161eb8d",
+"positive_page": 2,
+"hard_negative_page": 8,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1738,
+"query": "what is the name of the document?",
+"doc": "af0506a1688717efdbacf6a32161eb8d",
+"positive_page": 0,
+"hard_negative_page": 2,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2198,
+"query": "What are the Finding appropriate funding opportunities and Finding partners for joint proposals in Partnership and Research Development?",
+"doc": "b08ac4379456e141f5ea3b057a9eaaa7",
+"positive_page": 5,
+"hard_negative_page": 8,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2197,
+"query": "What is the percentage of share tools and templates?",
+"doc": "b08ac4379456e141f5ea3b057a9eaaa7",
+"positive_page": 11,
+"hard_negative_page": 10,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2196,
+"query": "What are your current 2 main challenges with partnerships?",
+"doc": "b08ac4379456e141f5ea3b057a9eaaa7",
+"positive_page": 8,
+"hard_negative_page": 6,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 333,
+"query": "If the page contain black and white color combo?",
+"doc": "b0909137339ce3b0cfd7603316435b5b",
+"positive_page": 0,
+"hard_negative_page": 8,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 334,
+"query": "How many yeas and nays have been in the Roll No. 386?",
+"doc": "b0909137339ce3b0cfd7603316435b5b",
+"positive_page": 12,
+"hard_negative_page": 13,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 335,
+"query": "What chapter is found on page 637?",
+"doc": "b0909137339ce3b0cfd7603316435b5b",
+"positive_page": 4,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 752,
+"query": "What date received is mentioned on page one?",
+"doc": "b1e943f1f20158441cf95a61503e90fb",
+"positive_page": 0,
+"hard_negative_page": 15,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 753,
+"query": "What is Bindu RANGA's email?",
+"doc": "b1e943f1f20158441cf95a61503e90fb",
+"positive_page": 0,
+"hard_negative_page": 18,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 751,
+"query": "What are the values under the \"Frequency\" column?",
+"doc": "b1e943f1f20158441cf95a61503e90fb",
+"positive_page": 9,
+"hard_negative_page": 12,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1440,
+"query": "This time for which university to become a National University with an intemational reach?",
+"doc": "b2cc3060b15c23f87270f51372dd2d4f",
+"positive_page": 6,
+"hard_negative_page": 4,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1442,
+"query": "what is the name of the subject in this document?",
+"doc": "b2cc3060b15c23f87270f51372dd2d4f",
+"positive_page": 0,
+"hard_negative_page": 6,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1439,
+"query": "On page 17, what is the percentage of enrolled in Ohio?",
+"doc": "b2cc3060b15c23f87270f51372dd2d4f",
+"positive_page": 16,
+"hard_negative_page": 11,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2630,
+"query": "What's Headquarters' phone number?",
+"doc": "b4cac8f77adedf9cf21f914534d342b9",
+"positive_page": 18,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2629,
+"query": "What is the AMENDMENT No?",
+"doc": "b4cac8f77adedf9cf21f914534d342b9",
+"positive_page": 5,
+"hard_negative_page": 4,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2631,
+"query": "WHAT IS THE TEST LABORATORY UNITS?",
+"doc": "b4cac8f77adedf9cf21f914534d342b9",
+"positive_page": 12,
+"hard_negative_page": 14,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1130,
+"query": "Which government of civil servant in 6 years?",
+"doc": "b5b42c1c33d3f1d32e9982454a5ad8b7",
+"positive_page": 1,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1133,
+"query": "Which company made this document?",
+"doc": "b5b42c1c33d3f1d32e9982454a5ad8b7",
+"positive_page": 1,
+"hard_negative_page": 5,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1131,
+"query": "What's the name of the slide on the eleventh page of the document?",
+"doc": "b5b42c1c33d3f1d32e9982454a5ad8b7",
+"positive_page": 10,
+"hard_negative_page": 13,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1190,
+"query": "What is The Team's first name?",
+"doc": "b608c655bf9034adb8b194b9e4373d85",
+"positive_page": 1,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1188,
+"query": "What is the base of the website?",
+"doc": "b608c655bf9034adb8b194b9e4373d85",
+"positive_page": 8,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1191,
+"query": "How many words can you record in 45 minutes?",
+"doc": "b608c655bf9034adb8b194b9e4373d85",
+"positive_page": 6,
+"hard_negative_page": 7,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1193,
+"query": "Where is the scars roebuck and co located?",
+"doc": "b6afc6b2fda76ecd891a5b3ef0acff33",
+"positive_page": 0,
+"hard_negative_page": 6,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1194,
+"query": "what is the name of the title",
+"doc": "b6afc6b2fda76ecd891a5b3ef0acff33",
+"positive_page": 0,
+"hard_negative_page": 2,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1192,
+"query": "what is the text of the yellow fonts in the first paragraph?",
+"doc": "b6afc6b2fda76ecd891a5b3ef0acff33",
+"positive_page": 0,
+"hard_negative_page": 2,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 820,
+"query": "Who is the Special Agent USDA-OIG who signed this affidavit?",
+"doc": "b98952e81510ed149375caed1e09cb33",
+"positive_page": 9,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 817,
+"query": "WHAT KIND OF RED APPLE ENTITY?",
+"doc": "b98952e81510ed149375caed1e09cb33",
+"positive_page": 6,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 821,
+"query": "By what other name is Joanna Fab known?",
+"doc": "b98952e81510ed149375caed1e09cb33",
+"positive_page": 0,
+"hard_negative_page": 5,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1789,
+"query": "HOW MUCH MA GET PAID?",
+"doc": "ba4e77b89e1277afae2768c9c41b1ff4",
+"positive_page": 19,
+"hard_negative_page": 9,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1786,
+"query": "What email is William Frentzen mentioned on page one?",
+"doc": "ba4e77b89e1277afae2768c9c41b1ff4",
+"positive_page": 0,
+"hard_negative_page": 14,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1787,
+"query": "Who is the Chief of Criminal Division?",
+"doc": "ba4e77b89e1277afae2768c9c41b1ff4",
+"positive_page": 0,
+"hard_negative_page": 17,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 448,
+"query": "Who may receive a portion of net income for health, education, support, comfortable maintenance and welfare?",
+"doc": "bce5b0dc7f1dd137f0e028cc74e7f98a",
+"positive_page": 4,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 447,
+"query": "which year specified in this document?",
+"doc": "bce5b0dc7f1dd137f0e028cc74e7f98a",
+"positive_page": 13,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 450,
+"query": "What are the text under the different items on page 7?",
+"doc": "bce5b0dc7f1dd137f0e028cc74e7f98a",
+"positive_page": 6,
+"hard_negative_page": 7,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1070,
+"query": "What is FAD number?",
+"doc": "c07e9a54a14a33d4337eb403bea33376",
+"positive_page": 14,
+"hard_negative_page": 4,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1068,
+"query": "What is the telephone number for Central Regional office?",
+"doc": "c07e9a54a14a33d4337eb403bea33376",
+"positive_page": 14,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1067,
+"query": "what are the steps for the design mentioned in the document?",
+"doc": "c07e9a54a14a33d4337eb403bea33376",
+"positive_page": 9,
+"hard_negative_page": 10,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 172,
+"query": "What is the name of process given here in the third part?",
+"doc": "c1ea193ea4432c457018711d5c853dda",
+"positive_page": 5,
+"hard_negative_page": 9,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 171,
+"query": "What is the company name?",
+"doc": "c1ea193ea4432c457018711d5c853dda",
+"positive_page": 0,
+"hard_negative_page": 1,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 170,
+"query": "What is the motor cover number?",
+"doc": "c1ea193ea4432c457018711d5c853dda",
+"positive_page": 4,
+"hard_negative_page": 1,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1873,
+"query": "What is amount of sward?",
+"doc": "c33b45f02ab9205243aa361bcc33e7a4",
+"positive_page": 1,
+"hard_negative_page": 6,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1872,
+"query": "What is contact number of welcome trust?",
+"doc": "c33b45f02ab9205243aa361bcc33e7a4",
+"positive_page": 0,
+"hard_negative_page": 1,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1871,
+"query": "What is the address off Engaging science welcome trust?",
+"doc": "c33b45f02ab9205243aa361bcc33e7a4",
+"positive_page": 8,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2314,
+"query": "What is the contact address?",
+"doc": "c3a523c3405f88aa38af5cc8982254b1",
+"positive_page": 6,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2312,
+"query": "What is the sentence for slate intermediate punishment?",
+"doc": "c3a523c3405f88aa38af5cc8982254b1",
+"positive_page": 13,
+"hard_negative_page": 12,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2315,
+"query": "DOES TIER I DV REQUIRE A GUILTY PLEA?",
+"doc": "c3a523c3405f88aa38af5cc8982254b1",
+"positive_page": 8,
+"hard_negative_page": 12,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 58,
+"query": "Which Department is mentioned on the 11th page?",
+"doc": "c676fde76aba8aedeeb6ecd064b817f6",
+"positive_page": 10,
+"hard_negative_page": 6,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 60,
+"query": "Who is the Director General?",
+"doc": "c676fde76aba8aedeeb6ecd064b817f6",
+"positive_page": 0,
+"hard_negative_page": 13,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 59,
+"query": "What is the second item under the opening remark of the April 13th Canada- Australia Public Policy Initiative?",
+"doc": "c676fde76aba8aedeeb6ecd064b817f6",
+"positive_page": 0,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1802,
+"query": "In which year was The sea ice extent was 1.3 1,000,000 square miles less than the historical average?",
+"doc": "c6a4a83ab271e5260c394341a880d248",
+"positive_page": 18,
+"hard_negative_page": 6,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1803,
+"query": "What are the signs of permafrost mentioned in page 8?",
+"doc": "c6a4a83ab271e5260c394341a880d248",
+"positive_page": 7,
+"hard_negative_page": 8,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1801,
+"query": "Tim taylor has been working on the crew in Denali for how many years?",
+"doc": "c6a4a83ab271e5260c394341a880d248",
+"positive_page": 8,
+"hard_negative_page": 7,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 899,
+"query": "Who was the mayor of the city of New Orleans at the time of this agreement?",
+"doc": "c825033a36e47a97e718df3e85827bb1",
+"positive_page": 0,
+"hard_negative_page": 10,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 902,
+"query": "what is the corporative endea vor agreement date?",
+"doc": "c825033a36e47a97e718df3e85827bb1",
+"positive_page": 0,
+"hard_negative_page": 11,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 901,
+"query": "Which people signed the document on page 6?",
+"doc": "c825033a36e47a97e718df3e85827bb1",
+"positive_page": 10,
+"hard_negative_page": 2,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2088,
+"query": "Does the document contain any maps?",
+"doc": "c99924db7652bf6a3f511f6aba5df207",
+"positive_page": 12,
+"hard_negative_page": 9,
+"ambiguous_text": true
+},
+{
+"source": "DUDE",
+"query_id": 2087,
+"query": "Which countries starting with \"G\" the Eureil Global Pass allow travel?",
+"doc": "c99924db7652bf6a3f511f6aba5df207",
+"positive_page": 13,
+"hard_negative_page": 10,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2089,
+"query": "Does the document contain any maps?",
+"doc": "c99924db7652bf6a3f511f6aba5df207",
+"positive_page": 13,
+"hard_negative_page": 9,
+"ambiguous_text": true
+},
+{
+"source": "DUDE",
+"query_id": 933,
+"query": "What is the year of passenger time table for New York Central System?",
+"doc": "c9e8f02292d20203bef5bb5d37882547",
+"positive_page": 0,
+"hard_negative_page": 2,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 932,
+"query": "How much is a Boston to Chicago fare?",
+"doc": "c9e8f02292d20203bef5bb5d37882547",
+"positive_page": 1,
+"hard_negative_page": 5,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 934,
+"query": "Which van carry containers to where?",
+"doc": "c9e8f02292d20203bef5bb5d37882547",
+"positive_page": 10,
+"hard_negative_page": 11,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2298,
+"query": "In table 2, which information are listed as an index?",
+"doc": "cb38f33458be78324409135807c8deac",
+"positive_page": 10,
+"hard_negative_page": 9,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2297,
+"query": "Where was the budget meeting held?",
+"doc": "cb38f33458be78324409135807c8deac",
+"positive_page": 0,
+"hard_negative_page": 7,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2299,
+"query": "Which 1 increases From roughly 10 percent of GDP to about 16 percent over the next 25 years?",
+"doc": "cb38f33458be78324409135807c8deac",
+"positive_page": 6,
+"hard_negative_page": 12,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2569,
+"query": "When does the Council meeting held?",
+"doc": "ccd579ea2921fb683f7e56692b900f22",
+"positive_page": 0,
+"hard_negative_page": 2,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2568,
+"query": "How many people did the Government Printing Office employ at the time of this document?",
+"doc": "ccd579ea2921fb683f7e56692b900f22",
+"positive_page": 6,
+"hard_negative_page": 7,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2567,
+"query": "When was the document issued?",
+"doc": "ccd579ea2921fb683f7e56692b900f22",
+"positive_page": 0,
+"hard_negative_page": 8,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1611,
+"query": "what is the masters of Lairs Foleide",
+"doc": "cce6f91330cd47656bd625dafbb38997",
+"positive_page": 0,
+"hard_negative_page": 9,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1610,
+"query": "What is the First name and Last name of this Curriculum vitae?",
+"doc": "cce6f91330cd47656bd625dafbb38997",
+"positive_page": 0,
+"hard_negative_page": 4,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1613,
+"query": "What is Lars birthday date",
+"doc": "cce6f91330cd47656bd625dafbb38997",
+"positive_page": 0,
+"hard_negative_page": 11,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 936,
+"query": "Which Agency is responsible for the I-15 N/B@ Pomerado Road location?",
+"doc": "cdc383cb22bf7562cf6d22d93fee759a",
+"positive_page": 2,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 939,
+"query": "What are the effected Juristrictions in the INUNDATION zone?",
+"doc": "cdc383cb22bf7562cf6d22d93fee759a",
+"positive_page": 1,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 937,
+"query": "What city name mentioned on page 4 of this document?",
+"doc": "cdc383cb22bf7562cf6d22d93fee759a",
+"positive_page": 3,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1230,
+"query": "Who did this engineering cost analysis?",
+"doc": "ce51f56dee157d4ec7d6ad193424bef1",
+"positive_page": 0,
+"hard_negative_page": 8,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1232,
+"query": "What are the topics that start with S in Module #1 on page 3?",
+"doc": "ce51f56dee157d4ec7d6ad193424bef1",
+"positive_page": 2,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1231,
+"query": "According to page 8, what are the things in the skill box?",
+"doc": "ce51f56dee157d4ec7d6ad193424bef1",
+"positive_page": 7,
+"hard_negative_page": 8,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2377,
+"query": "What is the leased year",
+"doc": "d02c71efb2744b583514b4cf65fb9c82",
+"positive_page": 0,
+"hard_negative_page": 18,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2375,
+"query": "Where is the minimum wage requirement found?",
+"doc": "d02c71efb2744b583514b4cf65fb9c82",
+"positive_page": 13,
+"hard_negative_page": 15,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2374,
+"query": "Which state mentioned on page one?",
+"doc": "d02c71efb2744b583514b4cf65fb9c82",
+"positive_page": 0,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1266,
+"query": "How much spanish gold bars buried?",
+"doc": "d153f89fbcaa6553d140e6c84cfb9d5d",
+"positive_page": 0,
+"hard_negative_page": 10,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1268,
+"query": "Who wrote the article \"How You Can Communicate with UFO Space Intelligences?\"",
+"doc": "d153f89fbcaa6553d140e6c84cfb9d5d",
+"positive_page": 1,
+"hard_negative_page": 5,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1267,
+"query": "How much is the 3-D SIGHT MAGNIFIERS?",
+"doc": "d153f89fbcaa6553d140e6c84cfb9d5d",
+"positive_page": 8,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2296,
+"query": "What type of view is shown in Figure 1 and what park is depicted on the red square?",
+"doc": "d396f115a0cbc958c312298619554cb6",
+"positive_page": 0,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2295,
+"query": "what is the ferguson's Brigade?",
+"doc": "d396f115a0cbc958c312298619554cb6",
+"positive_page": 10,
+"hard_negative_page": 8,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2294,
+"query": "What does Figure 4. Says about?",
+"doc": "d396f115a0cbc958c312298619554cb6",
+"positive_page": 7,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 650,
+"query": "What is the amount in Net sales in 2014?",
+"doc": "d9cc555a47345770b3b4e03af133d0d0",
+"positive_page": 1,
+"hard_negative_page": 8,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 651,
+"query": "what is Representative Director?",
+"doc": "d9cc555a47345770b3b4e03af133d0d0",
+"positive_page": 5,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 652,
+"query": "What are the elements of the Financial Position?",
+"doc": "d9cc555a47345770b3b4e03af133d0d0",
+"positive_page": 12,
+"hard_negative_page": 13,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1081,
+"query": "What are the Pages in which text is hilighted?",
+"doc": "d9f7ceb89af1a491071035ba90d0fda8",
+"positive_page": 14,
+"hard_negative_page": 10,
+"ambiguous_text": true
+},
+{
+"source": "DUDE",
+"query_id": 1076,
+"query": "Does the document contain any highlighted sections?",
+"doc": "d9f7ceb89af1a491071035ba90d0fda8",
+"positive_page": 14,
+"hard_negative_page": 6,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1080,
+"query": "What are the Pages in which text is hilighted?",
+"doc": "d9f7ceb89af1a491071035ba90d0fda8",
+"positive_page": 6,
+"hard_negative_page": 10,
+"ambiguous_text": true
+},
+{
+"source": "DUDE",
+"query_id": 2149,
+"query": "ORGANIZATION ANSWERED \"YES\" TO WHICH FORM?",
+"doc": "e0eddf0bdd94525bd1bd0c0b1f92c079",
+"positive_page": 3,
+"hard_negative_page": 12,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2147,
+"query": "What is revenue less expenses in the prior year?",
+"doc": "e0eddf0bdd94525bd1bd0c0b1f92c079",
+"positive_page": 0,
+"hard_negative_page": 1,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2148,
+"query": "What are the total assets at the end of the year?",
+"doc": "e0eddf0bdd94525bd1bd0c0b1f92c079",
+"positive_page": 10,
+"hard_negative_page": 11,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2216,
+"query": "WHO IS THE BOOK AUTHOR?",
+"doc": "e13494e894f9a46697b1df0ee88f474b",
+"positive_page": 0,
+"hard_negative_page": 7,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2213,
+"query": "What are the ranges of depth in feet shown on page six?m",
+"doc": "e13494e894f9a46697b1df0ee88f474b",
+"positive_page": 5,
+"hard_negative_page": 4,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2214,
+"query": "What is the degree of G.A. LEBOUR?",
+"doc": "e13494e894f9a46697b1df0ee88f474b",
+"positive_page": 0,
+"hard_negative_page": 12,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1282,
+"query": "How many bullet points are under Observations?",
+"doc": "e35951181159fdb89f99e7e938dd55a5",
+"positive_page": 5,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1283,
+"query": "What percentage makes up the 2 biggest piece in the pie chart shown?",
+"doc": "e35951181159fdb89f99e7e938dd55a5",
+"positive_page": 4,
+"hard_negative_page": 2,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1281,
+"query": "How 1,000,000 edits over for koavf?",
+"doc": "e35951181159fdb89f99e7e938dd55a5",
+"positive_page": 5,
+"hard_negative_page": 2,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 695,
+"query": "WHAT IS THE MAIN THEME FOR 150 TH POINT?",
+"doc": "e7c203f9904dfbe0540a1ef9d08309b9",
+"positive_page": 6,
+"hard_negative_page": 5,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 694,
+"query": "Internship Experience is only for which major",
+"doc": "e7c203f9904dfbe0540a1ef9d08309b9",
+"positive_page": 1,
+"hard_negative_page": 7,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 696,
+"query": "WHAT IS THE STANFORD UNIVERSITY CA ZIP CODE?",
+"doc": "e7c203f9904dfbe0540a1ef9d08309b9",
+"positive_page": 4,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2247,
+"query": "What name is on the form for page 14?",
+"doc": "e964c94b4d3e5455c0e127f1a5ad2d34",
+"positive_page": 13,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2245,
+"query": "What is the cost of the TV Armor 60\" screen protector?",
+"doc": "e964c94b4d3e5455c0e127f1a5ad2d34",
+"positive_page": 5,
+"hard_negative_page": 4,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2246,
+"query": "What is the vendor code for Pro Sound Inc?",
+"doc": "e964c94b4d3e5455c0e127f1a5ad2d34",
+"positive_page": 0,
+"hard_negative_page": 1,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 12,
+"query": "WHAT IS THE YEAR'S LIST OF SUBSCRIPTIONS AND DONATIONS?",
+"doc": "e99b57b9902fc92bd7b879c814e83c57",
+"positive_page": 5,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 11,
+"query": "what is the institution?",
+"doc": "e99b57b9902fc92bd7b879c814e83c57",
+"positive_page": 0,
+"hard_negative_page": 1,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 9,
+"query": "Who is GEORGE W. RIGGS?",
+"doc": "e99b57b9902fc92bd7b879c814e83c57",
+"positive_page": 6,
+"hard_negative_page": 2,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 979,
+"query": "what is the title order number?",
+"doc": "ea27bc06a9d633e50cfb94d622ba15fd",
+"positive_page": 0,
+"hard_negative_page": 7,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 977,
+"query": "Which 1 and when were the deemed to amend and supplement the Mortage?",
+"doc": "ea27bc06a9d633e50cfb94d622ba15fd",
+"positive_page": 8,
+"hard_negative_page": 1,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 980,
+"query": "In which city is Mortgage Department located?",
+"doc": "ea27bc06a9d633e50cfb94d622ba15fd",
+"positive_page": 1,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2706,
+"query": "What percentage of Burlington's population is over 65 years?",
+"doc": "ebddb566638335ef12990747a855fd91",
+"positive_page": 9,
+"hard_negative_page": 7,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2707,
+"query": "What date is mentioned on page one?",
+"doc": "ebddb566638335ef12990747a855fd91",
+"positive_page": 0,
+"hard_negative_page": 2,
+"ambiguous_text": true
+},
+{
+"source": "DUDE",
+"query_id": 2705,
+"query": "What is the DRAFT Housing Action Plan date?",
+"doc": "ebddb566638335ef12990747a855fd91",
+"positive_page": 0,
+"hard_negative_page": 5,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 569,
+"query": "WHAT YEAR WILL BE LAUNCH?",
+"doc": "ed67f4294582feeea184f77dc7f1af80",
+"positive_page": 0,
+"hard_negative_page": 7,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 570,
+"query": "What is the name of the Chairman?",
+"doc": "ed67f4294582feeea184f77dc7f1af80",
+"positive_page": 0,
+"hard_negative_page": 1,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 567,
+"query": "Does the document include a color pie chart?",
+"doc": "ed67f4294582feeea184f77dc7f1af80",
+"positive_page": 3,
+"hard_negative_page": 5,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2219,
+"query": "Who is the Lead Coordinator?",
+"doc": "efd88e41c5f2606c57929cac6c1c0605",
+"positive_page": 13,
+"hard_negative_page": 15,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2222,
+"query": "Which population may be affected by changes in aquatic habitat and species?",
+"doc": "efd88e41c5f2606c57929cac6c1c0605",
+"positive_page": 19,
+"hard_negative_page": 8,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2221,
+"query": "which country specified in this document?",
+"doc": "efd88e41c5f2606c57929cac6c1c0605",
+"positive_page": 0,
+"hard_negative_page": 4,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1093,
+"query": "What is the implementation timing?",
+"doc": "efe112230938594f794412ddc6883b98",
+"positive_page": 5,
+"hard_negative_page": 4,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1095,
+"query": "Which university is associated with Dr. Aubrey Paris?",
+"doc": "efe112230938594f794412ddc6883b98",
+"positive_page": 1,
+"hard_negative_page": 13,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1092,
+"query": "In Part 1, what is documented as a means to avoid chronic drought, flooding, and episodes of extreme weather?",
+"doc": "efe112230938594f794412ddc6883b98",
+"positive_page": 8,
+"hard_negative_page": 17,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2676,
+"query": "How many fertilizer warehouses are there?",
+"doc": "f09483101a6018918e1994421c9c5b24",
+"positive_page": 6,
+"hard_negative_page": 3,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2678,
+"query": "What is the title of the document and what year is noted?",
+"doc": "f09483101a6018918e1994421c9c5b24",
+"positive_page": 0,
+"hard_negative_page": 4,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2675,
+"query": "WHICH YEAR STARTED IN ANNUAL REPORT?",
+"doc": "f09483101a6018918e1994421c9c5b24",
+"positive_page": 0,
+"hard_negative_page": 4,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 982,
+"query": "what is the book name ?",
+"doc": "f0fe4fbad1fcedc2fcaa74491a33c998",
+"positive_page": 0,
+"hard_negative_page": 5,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 983,
+"query": "What is the Part No. of VALVE LINK?",
+"doc": "f0fe4fbad1fcedc2fcaa74491a33c998",
+"positive_page": 18,
+"hard_negative_page": 8,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 981,
+"query": "what is the part number given for the oil dipstick?",
+"doc": "f0fe4fbad1fcedc2fcaa74491a33c998",
+"positive_page": 6,
+"hard_negative_page": 8,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1672,
+"query": "HOW MANY ACCREDITATION CARDS ISSUED IN THE CATEGORY OF FERTILIZER?",
+"doc": "f238d08fc393d41fa8d0ff201f880d93",
+"positive_page": 5,
+"hard_negative_page": 6,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1671,
+"query": "QPS stands for what?",
+"doc": "f238d08fc393d41fa8d0ff201f880d93",
+"positive_page": 10,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1673,
+"query": "What are the ARCO - Symposium values \u00e2\u20ac\u2039\u00e2\u20ac\u2039for Number Conducted, Male and Female in table 1?",
+"doc": "f238d08fc393d41fa8d0ff201f880d93",
+"positive_page": 4,
+"hard_negative_page": 5,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1900,
+"query": "On page 10 under 'Bath & Body Works', what does the 3rd bullet point say?",
+"doc": "f3f1a4888874e1f1309d1090a7fd9675",
+"positive_page": 9,
+"hard_negative_page": 7,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1899,
+"query": "How many weeks was the year 2017?",
+"doc": "f3f1a4888874e1f1309d1090a7fd9675",
+"positive_page": 0,
+"hard_negative_page": 13,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1898,
+"query": "What is the website of L Brands?",
+"doc": "f3f1a4888874e1f1309d1090a7fd9675",
+"positive_page": 0,
+"hard_negative_page": 14,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2652,
+"query": "who is the fourth generation lowa newspaperman who resides in carroll?",
+"doc": "f5e1db4d2b826136d94f5744da48173b",
+"positive_page": 2,
+"hard_negative_page": 4,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2650,
+"query": "How many Facebook \"likes\" does Cityview now have?",
+"doc": "f5e1db4d2b826136d94f5744da48173b",
+"positive_page": 7,
+"hard_negative_page": 1,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2651,
+"query": "What is the phone number of Big Green Umbrella Media Inc?",
+"doc": "f5e1db4d2b826136d94f5744da48173b",
+"positive_page": 0,
+"hard_negative_page": 6,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2598,
+"query": "What are the titles of the people on the board for Disciplinary Action?",
+"doc": "f79d3e7d5053d011857e6f628ec9eeca",
+"positive_page": 0,
+"hard_negative_page": 5,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2596,
+"query": "WHO IS THE SECOND RESPONDENT?",
+"doc": "f79d3e7d5053d011857e6f628ec9eeca",
+"positive_page": 0,
+"hard_negative_page": 2,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2595,
+"query": "What is the Dates of Inquiry?",
+"doc": "f79d3e7d5053d011857e6f628ec9eeca",
+"positive_page": 0,
+"hard_negative_page": 6,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 702,
+"query": "WHAT IS ITC LIMITED LOGO COLOR?",
+"doc": "f86d073b0d735ac873a65d906ba82758",
+"positive_page": 0,
+"hard_negative_page": 10,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 703,
+"query": "What is the Dividend Identification No. in 1999-00?",
+"doc": "f86d073b0d735ac873a65d906ba82758",
+"positive_page": 12,
+"hard_negative_page": 10,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 705,
+"query": "what is the website?",
+"doc": "f86d073b0d735ac873a65d906ba82758",
+"positive_page": 13,
+"hard_negative_page": 9,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 493,
+"query": "Which name include for first line?",
+"doc": "f87806d1411f06769f6b61f6e2eeed22",
+"positive_page": 0,
+"hard_negative_page": 5,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 492,
+"query": "What is the rank and phone number of the person who wrote the e-mail on page 3?",
+"doc": "f87806d1411f06769f6b61f6e2eeed22",
+"positive_page": 2,
+"hard_negative_page": 1,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 494,
+"query": "who is the commander?",
+"doc": "f87806d1411f06769f6b61f6e2eeed22",
+"positive_page": 2,
+"hard_negative_page": 6,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2190,
+"query": "What is MIN number?",
+"doc": "f8e0ee9fb4524ce901f735803bf97ece",
+"positive_page": 0,
+"hard_negative_page": 10,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2189,
+"query": "Who prepared the document and what state was it prepared in?",
+"doc": "f8e0ee9fb4524ce901f735803bf97ece",
+"positive_page": 0,
+"hard_negative_page": 9,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 2191,
+"query": "In this Deed of Trust document, who is the borrower?m",
+"doc": "f8e0ee9fb4524ce901f735803bf97ece",
+"positive_page": 0,
+"hard_negative_page": 8,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 140,
+"query": "What is the Indian Space Program in Chandigarh?",
+"doc": "fdac8d1e9ef56519371df7e6532df27d",
+"positive_page": 16,
+"hard_negative_page": 19,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 139,
+"query": "What is IISU stands for?",
+"doc": "fdac8d1e9ef56519371df7e6532df27d",
+"positive_page": 13,
+"hard_negative_page": 7,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 138,
+"query": "What are the uses of Indian remote sensing satellite constellation?",
+"doc": "fdac8d1e9ef56519371df7e6532df27d",
+"positive_page": 5,
+"hard_negative_page": 12,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 745,
+"query": "What is the street address of Mortgage Bankers Association?",
+"doc": "fdb3549de904fac731d1232fe68fc10f",
+"positive_page": 1,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 746,
+"query": "What quarter is the bankers report reporting on for 2012?",
+"doc": "fdb3549de904fac731d1232fe68fc10f",
+"positive_page": 2,
+"hard_negative_page": 0,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 744,
+"query": "What is the copyright date?",
+"doc": "fdb3549de904fac731d1232fe68fc10f",
+"positive_page": 1,
+"hard_negative_page": 5,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 1841,
+"query": "What year is the calendar?",
+"doc": "fe9fe782c74d7c9fa27f5e3af26ddebb",
+"positive_page": 4,
+"hard_negative_page": 0,
+"ambiguous_text": true
+},
+{
+"source": "DUDE",
+"query_id": 1840,
+"query": "what year is the calendar?",
+"doc": "fe9fe782c74d7c9fa27f5e3af26ddebb",
+"positive_page": 10,
+"hard_negative_page": 0,
+"ambiguous_text": true
+},
+{
+"source": "DUDE",
+"query_id": 1842,
+"query": "WHAT YEAR OF VOYAGER 2 NAPTUNE FLYBY/",
+"doc": "fe9fe782c74d7c9fa27f5e3af26ddebb",
+"positive_page": 9,
+"hard_negative_page": 7,
+"ambiguous_text": false
+},
+{
+"source": "DUDE",
+"query_id": 30,
+"query": "What is 60 lbs. ft. converted to 4 N.m in the metric conversion chart?",
+"doc": "ff045b648811c1feee9bdc5f7687faa8",
+"positive_page": 10,
+"hard_negative_page": 4,
+"ambiguous_text": true
+},
+{
+"source": "DUDE",
+"query_id": 29,
+"query": "What is 60 lbs. ft. converted to 4 N.m in the metric conversion chart?",
+"doc": "ff045b648811c1feee9bdc5f7687faa8",
+"positive_page": 2,
+"hard_negative_page": 4,
+"ambiguous_text": true
+},
+{
+"source": "DUDE",
+"query_id": 31,
+"query": "Which country include for the receipt?",
+"doc": "ff045b648811c1feee9bdc5f7687faa8",
+"positive_page": 11,
+"hard_negative_page": 6,
+"ambiguous_text": false
+}
+]

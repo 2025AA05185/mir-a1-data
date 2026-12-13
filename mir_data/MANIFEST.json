@@ -1,0 +1,22 @@
+{
+ "cache/ce_scores_241971_f2c52938.npy": "250bd143e73050fb0d18a27061043ccd13c3d096374428708e3290eabbba33ed",
+ "cache/clip_queries_f2c52938.npy": "da78d2979dc3f1d6c7b2463a6a2880b38ec35d0738cbc0dee9c734ab1031f1c4",
+ "cache/clip_views_f2c52938.npy": "246b6b83004a0dcbc9ee322611090064e00146d866ed7de4566cca8d2e21d213",
+ "cache/maxsim_pages_f2c52938.npy": "e40c77bb7bbb80a29ad81714882f6f588a93a5339061a084874aed89a4f04c85",
+ "cache/sbert_chunks_f2c52938.npy": "852ae431b680cf92b6531a43cb3adac82e2b04f5ddbcdc05449e337238244b85",
+ "cache/sbert_pages_f2c52938.npy": "87c61d66526f7fee9ef13482135b9df272d226857adb4d5c9c9c6d60d1428a7f",
+ "cache/sbert_raw_chunks_f2c52938.npy": "dc5d00c9b93de6b8bee0a315223189cc3369e47ae6d63341d06a7568b1f52f9b",
+ "corpus.jsonl": "449ecdb21af00992b21039749d5c9f0fb56746ef936be51bad130929a172d52f",
+ "images/TAT-DQA__asm-international-nv_2019__34.jpg": "40761802c84dcc9c9876e9ca1f5514544f8dae2ffcf192de6e24207206a4dc27",
+ "images/TAT-DQA__black-knight-financial-services-inc_2019__69.jpg": "3e77063f6d4481792f5613566343f5604864dfbaa87f78c3f926abc0c007f39f",
+ "images/TAT-DQA__everbridge-inc_2019__128.jpg": "a91235cef814237da0ee016cdec455f4e317b8a0208ecf10a0cd9b03c1f17f6e",
+ "images/TAT-DQA__everbridge-inc_2019__59.jpg": "7471d9141f9e2f3952900552a650b183d0a21293a367dd2220237792615e40ea",
+ "images/TAT-DQA__first-solar-inc_2019__143.jpg": "8b22c46789c9e7aba58590efae9aaf3985123c7cc291aef8d02836569ba46871",
+ "images/TAT-DQA__fitbit-inc_2019__100.jpg": "504efbfd14409da8cb3e00a2db77d4dd18672618018a0ce19db6985275b6224e",
+ "images/TAT-DQA__hc2-holdings-inc_2019__119.jpg": "0e2231c132682bdb6a7a04404387c0344f8a7456ab59f364bfbadf5e834ebd03",
+ "images/TAT-DQA__hc2-holdings-inc_2019__156.jpg": "d827a635b983a9a04273d086afede4b990e75d9d2239227b2186a3887f13a899",
+ "images/TAT-DQA__hc2-holdings-inc_2019__82.jpg": "8bee865acf56aa46589123b4e264fc39f5b3c44874a4ef8e93cca3f50b7d890e",
+ "images/TAT-DQA__ringcentral_2019__109.jpg": "09829540f4038a6f32e7110b143d27ad020cf20af62a952da9f7b16cab9ebd8b",
+ "layouts.json": "db07ac6c598d092bafad7cdc2f03df5549390fca931d5659446793e24dcda190",
+ "queries.json": "67c25fe4c49d4d54ed2d251b2711f793d01853b216c4c5cbace1773034260e98"
+}
